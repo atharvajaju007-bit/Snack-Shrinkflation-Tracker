@@ -1,0 +1,8 @@
+product_id,date,type,size_change_pct
+P001,2026-06-01,shrink,-20.0
+P003,2026-07-01,shrink,-15.5
+P006,2026-07-01,shrink,-19.6
+P008,2026-02-01,shrink,-6.2
+P010,2026-05-01,shrink,-5.3
+P014,2026-06-01,shrink,-14.9
+P020,2026-05-01,shrink,-14.8

@@ -1,6 +1,6 @@
 """Checks CSVs against contract v1. Usage: python validate.py"""
 import csv, datetime, sys
-rd = lambda f: list(csv.DictReader(open(f)))
+rd = lambda f: list(csv.DictReader(open(f, encoding='utf-8')))
 P, N, H = rd("products.csv"), rd("nutrition.csv"), rd("price_history.csv")
 ids, err = {r["product_id"] for r in P}, []
 if len(ids) != len(P): err.append("duplicate product_id")
