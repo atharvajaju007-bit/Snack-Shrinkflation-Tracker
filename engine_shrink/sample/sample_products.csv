@@ -1,0 +1,6 @@
+product_id,name,brand,category,barcode
+P001,Choco Bar,SweetCo,Snacks,1234567890123
+P002,Chips,SaltyCo,Snacks,1234567890124
+P003,Juice,DrinkCo,Beverages,1234567890125
+P004,Milk,DairyCo,Beverages,1234567890126
+P005,Cereal,GrainCo,Breakfast,1234567890127

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snack Checker</title>
+<style>
+:root{--bg:#f4f6f3;--card:#fff;--ink:#16211b;--mute:#66756c;--line:#e0e6e2;--brand:#0c831f;--bad:#b3261e;--good:#0c831f}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1511;--card:#18211b;--ink:#e8efea;--mute:#9fb0a6;--line:#2b392f;--brand:#4cc26a;--bad:#f0847d;--good:#4cc26a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif;padding-bottom:70px}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);padding:10px 14px}
+.top{max-width:980px;margin:0 auto;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.logo{font:700 1.15rem Georgia,serif;color:var(--brand)}
+input[type=search],select{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+input[type=search]{flex:1;min-width:180px}
+main{max-width:980px;margin:0 auto;padding:14px}
+.note,.sub{color:var(--mute);font-size:.82rem}.note{margin:0 0 12px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card:hover{border-color:var(--brand)}.lk{color:inherit;text-decoration:none;flex:1}
+.cmp{display:block;padding:6px 10px;border-top:1px solid var(--line);font-size:.8rem;color:var(--mute);cursor:pointer}
+.im{position:relative;aspect-ratio:1;background:#fff;display:flex;align-items:center;justify-content:center}
+.im img{width:100%;height:100%;object-fit:contain}.ph{display:none;font-size:3rem}.im.noimg .ph{display:flex}
+.im.big{max-width:280px;width:100%;border-radius:12px;border:1px solid var(--line)}
+.gr{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:28px;border-radius:8px;font-weight:800}
+.im .gr{position:absolute;top:8px;left:8px}
+.meta{padding:10px;display:flex;flex-direction:column;gap:2px}.nm{font-weight:600;font-size:.92rem}
+.tag{font-size:.75rem;font-weight:700;margin-top:4px}.bad{color:var(--bad)}.good{color:var(--good)}.mute{color:var(--mute)}
+.back{display:inline-block;margin-bottom:12px;color:var(--brand);font-weight:600;text-decoration:none}
+.rep{display:grid;grid-template-columns:minmax(0,280px) 1fr;gap:20px}@media(max-width:700px){.rep{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:12px}
+h1,h2{margin:0 0 4px;font-family:Georgia,serif}h1{font-size:1.4rem}h2{font-size:1.05rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+.res{font-weight:800;font-size:1.1rem;margin:2px 0}
+.scale{display:flex;gap:6px;align-items:center;margin:8px 0}.scale span{width:34px;height:34px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:800;opacity:.4}
+.scale .on{opacity:1;transform:scale(1.25);box-shadow:0 2px 8px #0003}
+ul{margin:4px 0;padding-left:20px}canvas{max-height:170px}
+.tg{display:flex;gap:6px;margin:6px 0}.tg button{font:inherit;padding:6px 12px;border:1px solid var(--line);border-radius:99px;background:var(--bg);color:var(--ink);cursor:pointer}
+.tg button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.nrow{margin:8px 0}.bar2{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:3px}.bar2 i{display:block;height:100%}
+.buy,.go{display:inline-block;background:var(--brand);color:#fff;padding:12px 18px;border-radius:10px;font-weight:700;text-decoration:none}
+#cbar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 14px;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;z-index:6}
+#cbar[hidden]{display:none}.go{padding:8px 14px}.go.off{opacity:.4;pointer-events:none}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;font-size:.9rem;vertical-align:top}th{color:var(--mute);font-weight:600;width:28%}
+.win{color:var(--good);font-weight:800}
+a:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid #ee8100;outline-offset:2px}
+footer{max-width:980px;margin:0 auto;padding:0 14px 40px;font-size:.78rem;color:var(--mute)}
+</style></head><body>
+<header><div class="top"><span class="logo">Snack Checker</span>
+<input type="search" id="q" value="Chips" placeholder="Search chips, namkeen, brand..." aria-label="Search"></div></header>
+<main id="list"><p class="note" id="banner"></p>
+<div class="bar"><span id="count" class="sub"></span>
+<select id="sort" aria-label="Sort"><option value="grade">Healthiest first (A to E)</option><option value="price">Lowest price per 100 g</option></select></div>
+<div class="grid" id="grid"></div></main>
+<main id="detail" hidden></main>
+<div id="cbar" hidden></div>
+<footer>Grades follow the Nutri-Score scale (A best, E worst) from nutrition per 100 g, without the fruit and vegetable points. FDA does not give A to E grades. Product data and photos: Open Food Facts contributors (CC BY-SA). We never judge taste.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const get=async u=>{const r=await fetch(u);if(!r.ok)throw 0;return u.endsWith('.csv')?r.text():r.json()};
+const first=async(...u)=>{for(const x of u){try{return[await get(x),x]}catch(e){}}throw new Error('Data files not found. Run: python3 -m http.server --directory web')};
+const csv=t=>{const[h,...r]=t.trim().split(/\r?\n/);const k=h.split(',');return r.map(l=>Object.fromEntries(l.split(',').map((v,i)=>[k[i],v])))};
+const GR={A:'#038141',B:'#85bb2f',C:'#fecb02',D:'#ee8100',E:'#e63e11'},ORD={A:0,B:1,C:2,D:3,E:4};
+const LAB={healthy:'Healthy',ok:'OK',think_twice:'Think twice',not_enough_data:'Not enough data'};
+const NAME={sat_fat_g:'saturated fat',salt_g:'salt',sugars_g:'sugar',fibre_g:'fibre',protein_g:'protein'};
+const WORSE={salt_g:'saltier',sugars_g:'sweeter',sat_fat_g:'fattier'};
+const EMO={chips:'🍟',namkeen:'🥜'},f1=x=>+(+x).toFixed(1),f2=x=>+(+x).toFixed(2),f3=x=>+(+x).toFixed(3);
+const mon=d=>new Date(d).toLocaleDateString('en-IN',{month:'long',year:'numeric'});
+// benchmark rows per 100 g. dv = FDA Daily Value (salt: 2300 mg sodium = 5.75 g salt; sugar: FDA value is for added sugar).
+// lim = strictest Nutri-Score level: the most a nutrient can have before it adds penalty points (fibre/protein: level for top points).
+const NU=[{k:'energy_kj',t:'Calories',u:'kcal',c:v=>v/4.184,dv:2000,lim:80,pos:0},{k:'sat_fat_g',t:'Saturated fat',u:'g',c:v=>v,dv:20,lim:1,pos:0},
+{k:'sugars_g',t:'Sugar',u:'g',c:v=>v,dv:50,lim:4.5,pos:0},{k:'salt_g',t:'Salt',u:'g',c:v=>v,dv:5.75,lim:.225,pos:0},
+{k:'fibre_g',t:'Fibre',u:'g',c:v=>v,dv:28,lim:4.7,pos:1},{k:'protein_g',t:'Protein',u:'g',c:v=>v,dv:50,lim:8,pos:1}];
+var D=[],charts=[],cmp=[],MODE='fda',curId='';
+const nv=(p,n)=>p.h.nutrition?n.c(p.h.nutrition[n.k]):null,fv=(n,v)=>`${n.u==='kcal'?Math.round(v):f2(v)} ${n.u}`;
+const badge=g=>g?`<span class="gr" style="background:${GR[g]};color:${g==='B'||g==='C'?'#16211b':'#fff'}">${g}</span>`:'<span class="gr" style="background:#8a948e;color:#fff">?</span>';
+const reason=r=>{const n=NU.find(x=>x.k===r.nutrient);return(r.nutrient==='energy_kj'?Math.round(r.value/4.184)+' kcal':r.value+' g '+NAME[r.nutrient])+' ('+r.level.replace('_',' ')+')'+(n?`, Grade A limit is ${f3(n.lim)} ${n.u}`:'');};
+function story(p){
+ const sh=p.s.shrink||{},hist=p.s.history||[],h=p.h,words=[];
+ const up=hist.length>1?(hist.at(-1).price_per_100g/hist[0].price_per_100g-1)*100:0,since=hist.length>1?` since ${mon(hist[0].date)}`:'';
+ let shrink,price,nutri;
+ if(sh.detected){words.push(sh.confirmed?'smaller':'possibly smaller');
+  const pr=sh.price_before===sh.price_after?`still ₹${sh.price_after}`:`₹${sh.price_before} to ₹${sh.price_after}`;
+  shrink={r:sh.confirmed?'Got smaller':'Possibly smaller',c:'bad',l:[`${sh.confirmed?'Was':'Older records show'} ${sh.size_before_g} g, now ${sh.size_after_g} g (${f1(Math.abs(sh.size_change_pct))}% smaller), ${pr}, in ${mon(sh.date)}.`,`You pay about ${f1(sh.unit_price_change_pct)}% more per 100 g for the same product.`]}}
+ else if(p.s.data_sufficient===false||hist.length<2)shrink={r:'Not enough history to check',c:'mute',l:[]};
+ else shrink={r:'No shrinkflation found',c:'good',l:['The pack size has not dropped in the records we have.']};
+ let good=false;
+ if(up>=5){words.push('pricier');price={r:'Got pricier',c:'bad',l:[`Price per 100 g went from ₹${f1(hist[0].price_per_100g)} to ₹${f1(hist.at(-1).price_per_100g)} (${Math.round(up)}% more)${since}.`]}}
+ else if(up<=-5){good=true;price={r:'Better deal',c:'good',l:[`Price per 100 g fell from ₹${f1(hist[0].price_per_100g)} to ₹${f1(hist.at(-1).price_per_100g)} (${Math.round(-up)}% less)${since}.`]}}
+ else if(hist.length>1)price={r:'Price steady',c:'good',l:[`Price per 100 g is about ₹${f1(hist.at(-1).price_per_100g)}${since}.`]};
+ else price={r:'Not enough history to check',c:'mute',l:[]};
+ const nw=[],nl=[];
+ (h.nutrition_changes||[]).forEach(c=>{if(WORSE[c.nutrient]&&c.change_pct>0){nw.push(WORSE[c.nutrient]);words.push(WORSE[c.nutrient]);
+  nl.push(`${NAME[c.nutrient][0].toUpperCase()+NAME[c.nutrient].slice(1)} went up from ${c.from} g to ${c.to} g per 100 g (about ${Math.round(c.change_pct)}% more), compared with the earliest record.`)}});
+ nutri=nw.length?{r:'Now '+nw.join(' and '),c:'bad',l:nl}:{r:'No worsening found',c:'good',l:[]};
+ let sr_r = sh.detected ? (sh.confirmed ? 'Got smaller' : 'Possibly smaller') : '';
+ if (up >= 5) sr_r = sr_r ? sr_r + ' and pricier' : 'Got pricier';
+ else if (up <= -5 && !sr_r) sr_r = 'Better deal';
+ else if (hist.length > 1 && !sr_r) sr_r = 'Price steady';
+ const sr_c = (sh.detected || up >= 5) ? 'bad' : (!sh.detected && up <= -5) ? 'good' : hist.length > 1 ? 'good' : 'mute';
+ const sr_l = [...(sh.detected ? shrink.l : []), ...(hist.length > 1 ? price.l : [])];
+ const shrink_res = {r: sr_r || shrink.r, c: sr_c, l: sr_l};
+ return{head:good&&!words.length?'Better deal':words.length?words.join(' and ').replace(/^./,c=>c.toUpperCase()):'',good:good&&!words.length,shrink,price,shrink_res,nutri}}
+const img=(p,big)=>`<div class="im ${big?'big':''} ${p.img?'':'noimg'}">${p.img?`<img loading="lazy" src="${esc(p.img)}" alt="${esc(p.name)}" onerror="this.parentNode.classList.add('noimg');this.remove()">`:''}<span class="ph">${EMO[p.category]||'🍿'}</span>${big?'':badge(p.h.grade)}</div>`;
+const card=p=>{const st=story(p);return`<div class="card"><a class="lk" href="#${encodeURIComponent(p.product_id)}">${img(p)}<div class="meta"><span class="nm">${esc(p.name)}</span><span class="sub">${esc(p.brand)} · ${p.s.pack_now_g} g</span><b>₹${p.s.price_now}</b>${st.head?`<span class="tag ${st.good?'good':'bad'}">${esc(st.head)}</span>`:''}</div></a><label class="cmp"><input type="checkbox" data-id="${esc(p.product_id)}" ${cmp.includes(p.product_id)?'checked':''}> Compare</label></div>`};
+function list(){
+ const q=$('#q').value.trim().toLowerCase(),by=$('#sort').value,g=p=>ORD[p.h.grade]??9;
+ const rows=D.filter(p=>!q||[p.name,p.brand,p.category].join(' ').toLowerCase().includes(q));
+ rows.sort(by==='price'?(a,b)=>a.s.price_per_100g_now-b.s.price_per_100g_now:(a,b)=>g(a)-g(b)||(b.h.health_score??-1)-(a.h.health_score??-1));
+ $('#count').textContent=`${rows.length} products${q?` for “${$('#q').value.trim()}”`:''}`;
+ $('#grid').innerHTML=rows.length?rows.map(card).join(''):'<p>No products match. Try “chips”.</p>'}
+const sec=(t,x)=>`<div class="panel"><h2>${t}</h2><div class="res ${x.c}">${esc(x.r)}</div>${x.l.length?`<ul>${x.l.map(l=>`<li>${esc(l)}</li>`).join('')}</ul>`:''}</div>`;
+function bench(p){
+ if(!p.h.nutrition)return'';
+ const rows=NU.map(n=>{const v=nv(p,n);let txt,ok,w;
+  if(MODE==='fda'){const pct=v/n.dv*100;w=pct;
+   if(n.k==='energy_kj'){txt=`${fv(n,v)} · ${Math.round(pct)}% of a 2,000-calorie day`;ok=null}
+   else{const lv=pct<=5?'low':pct>=20?'high':'medium';ok=lv==='medium'?null:(lv==='high')===!!n.pos;txt=`${fv(n,v)} · ${Math.round(pct)}% of daily value (${lv})`}}
+  else{ok=n.pos?v>=n.lim:v<=n.lim;w=v/n.lim*50;
+   txt=n.pos?`${fv(n,v)} · needs at least ${f3(n.lim)} ${n.u} · ${ok?'meets it':'below it'}`:`${fv(n,v)} · grade A limit ${f3(n.lim)} ${n.u} · ${ok?'within limit':f1(v/n.lim)+'× the limit'}`}
+  const col=ok===true?'var(--good)':ok===false?'var(--bad)':'#ee8100';
+  return`<div class="nrow"><b>${n.t}</b> <span class="sub">${txt}</span><div class="bar2"><i style="width:${Math.max(2,Math.min(w,100))}%;background:${col}"></i></div></div>`}).join('');
+ const note=MODE==='fda'?'FDA does not grade foods A to E. This compares each nutrient with the FDA Daily Value, per 100 g (labels use per serving). FDA guide: 5% or less is low, 20% or more is high. The FDA sugar value is for added sugar; this shows total sugar.'
+  :'The strictest Nutri-Score level for each nutrient: the most it can have before it adds penalty points. A real grade A food can go over a limit if fibre and protein make up for it.';
+ return`<div class="panel"><h2>Compared with a healthy benchmark</h2><div class="tg"><button data-m="fda" class="${MODE==='fda'?'on':''}">FDA daily value</button><button data-m="a" class="${MODE==='a'?'on':''}">Grade A limit</button></div>${rows}<p class="sub">${note}</p></div>`}
+function detail(p){
+ charts.forEach(c=>c.destroy());charts=[];curId=p.product_id;
+ const st=story(p),h=p.h,s=p.s,hs=s.history||[];
+ const buy='https://blinkit.com/s/?q='+encodeURIComponent(p.name.toLowerCase().includes(p.brand.toLowerCase())?p.name:p.brand+' '+p.name);
+ $('#detail').innerHTML=`<a class="back" href="#">← Back to results</a><div class="rep"><div>${img(p,1)}</div><div>
+ <div class="panel"><h1>${esc(p.name)}</h1><div class="sub">${esc(p.brand)} · ${esc(p.category)} · ${s.pack_now_g} g · <b>₹${s.price_now}</b> (₹${f1(s.price_per_100g_now)} per 100 g)</div>
+ <div class="scale" aria-label="Grade ${h.grade||'unknown'}">${'ABCDE'.split('').map(x=>`<span class="${x===h.grade?'on':''}" style="background:${GR[x]};color:${x==='B'||x==='C'?'#16211b':'#fff'}">${x}</span>`).join('')}</div>
+ <div><b>${h.grade?`Grade ${h.grade}: `:''}${LAB[h.label]||h.label}</b>${h.category_rank?` · ranked ${h.category_rank} of ${h.category_size} in ${esc(p.category)}`:''}</div></div>
+ <div class="panel"><h2>Why this grade</h2>${h.reasons.length?`<ul>${h.reasons.map(r=>`<li>${esc(reason(r))} per 100 g</li>`).join('')}</ul>`:'<div class="sub">Not enough nutrition data to grade this product.</div>'}</div>
+ ${bench(p)}${sec('Shrinkflation result',st.shrink_res)}${hs.length>1?'<div class="panel"><canvas id="ch" aria-label="Price per 100 g over time"></canvas></div>':''}${sec('Nutrition changes',st.nutri)}
+ <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap"><button class="buy" style="border:none;font:inherit;cursor:pointer;background:#e8efea;color:#16211b" onclick="if(!cmp.includes('${p.product_id}'))cmp.push('${p.product_id}');bar();location.hash='';">Confused? Compare with another</button>
+ <a class="buy" href="${buy}" target="_blank" rel="noopener">Search on Blinkit ↗</a></div><p class="sub">Opens a Blinkit search for this product. Blinkit's own price and pack may differ.</p></div></div>`;
+ if(hs.length>1)charts.push(new Chart($('#ch'),{type:'line',data:{labels:hs.map(x=>x.date),datasets:[{label:'₹ per 100 g',data:hs.map(x=>x.price_per_100g),borderColor:'#0c831f',tension:.2}]},options:{plugins:{legend:{display:false}},animation:false}}))}
+function compare(a,b){
+ const sa=story(a),sb=story(b),R=[];
+ const cell=(t,w)=>`<td>${w?'<span class="win">✓</span> ':''}${t}</td>`;
+ const add=(t,x,y,fx,fy,low)=>{const d=x!=null&&y!=null&&x!==y,wa=d&&(low?x<y:x>y);R.push(`<tr><th>${t}</th>${cell(fx,wa)}${cell(fy,d&&!wa)}</tr>`)};
+ add('Grade',ORD[a.h.grade]??9,ORD[b.h.grade]??9,a.h.grade||'?',b.h.grade||'?',1);
+ add('Price per 100 g',a.s.price_per_100g_now,b.s.price_per_100g_now,'₹'+f1(a.s.price_per_100g_now),'₹'+f1(b.s.price_per_100g_now),1);
+ add('Pack and price',null,null,`${a.s.pack_now_g} g · ₹${a.s.price_now}`,`${b.s.pack_now_g} g · ₹${b.s.price_now}`);
+ NU.forEach(n=>{const x=nv(a,n),y=nv(b,n);add(n.t+' (per 100 g)',x,y,x==null?'n/a':fv(n,x),y==null?'n/a':fv(n,y),!n.pos)});
+ add('Shrinkflation check',null,null,sa.shrink.r,sb.shrink.r);add('Price trend',null,null,sa.price.r,sb.price.r);add('Nutrition changes',null,null,sa.nutri.r,sb.nutri.r);
+ const ga=ORD[a.h.grade]??9,gb=ORD[b.h.grade]??9,sc=p=>p.h.health_score??-1;
+ const hl=ga!==gb?(ga<gb?a:b):sc(a)!==sc(b)?(sc(a)>sc(b)?a:b):null,ch=a.s.price_per_100g_now!==b.s.price_per_100g_now?(a.s.price_per_100g_now<b.s.price_per_100g_now?a:b):null;
+ const verdict=hl&&hl===ch?`Better pick: ${hl.name}. It is healthier and cheaper per 100 g.`:hl&&ch?`Trade-off: ${hl.name} is healthier (grade ${hl.h.grade||'?'}), ${ch.name} is cheaper per 100 g.`:hl?`Healthier: ${hl.name}.`:ch?`Cheaper per 100 g: ${ch.name}.`:'These two look about the same.';
+ $('#detail').innerHTML=`<a class="back" href="#">← Back to results</a><h1>Compare</h1><div class="panel"><div class="res">${esc(verdict)}</div><div class="sub">Health first, then price per 100 g. ✓ marks the better value in each row.</div></div>
+ <table><tr><th></th><td>${img(a,1)}<b>${esc(a.name)}</b><div class="sub">${esc(a.brand)}</div></td><td>${img(b,1)}<b>${esc(b.name)}</b><div class="sub">${esc(b.brand)}</div></td></tr>${R.join('')}</table>`}
+function bar(){const b=$('#cbar'),P=cmp.map(id=>D.find(x=>x.product_id===id));b.hidden=!cmp.length;
+ b.innerHTML=cmp.length?`<span>Compare: <b>${P.map(p=>esc(p.name)).join('</b> vs <b>')}</b>${cmp.length<2?' (pick one more)':''}</span><a class="go ${cmp.length<2?'off':''}" href="#cmp=${cmp.join(',')}">Compare now</a><button type="button" data-clear="1">Clear</button>`:''}
+function route(){
+ const hs=decodeURIComponent(location.hash.slice(1)),pc=hs.startsWith('cmp=')?hs.slice(4).split(',').map(id=>D.find(x=>x.product_id===id)):[],p=D.find(x=>x.product_id===hs);
+ charts.forEach(c=>c.destroy());charts=[];
+ const show=!!p||pc.length===2&&pc.every(Boolean);
+ $('#list').hidden=show;$('#detail').hidden=!show;
+ if(p){detail(p);scrollTo(0,0)}else if(show){compare(pc[0],pc[1]);scrollTo(0,0)}else list()}
+(async()=>{try{
+ const[[pr,pu],[sh],[he]]=await Promise.all([first('data/products.csv','data/sample_products.csv'),first('data/shrink_results.json','data/sample_shrink_results.json'),first('data/health_results.json','data/sample_health_results.json')]);
+ let im={};try{csv(await get('data/images.csv')).forEach(r=>im[r.product_id]=r.image_url)}catch(e){}
+ const S=Object.fromEntries((sh.products||sh).map(x=>[x.product_id,x])),H=Object.fromEntries(he.map(x=>[x.product_id,x]));
+ D=csv(pr).filter(p=>S[p.product_id]&&H[p.product_id]).map(p=>({...p,img:im[p.product_id]||'',s:S[p.product_id],h:H[p.product_id]}));
+ $('#banner').textContent=(pu.includes('sample')?'Demo with sample products. ':'')+'Price history is synthetic, built around a few hand-logged real prices. Nutrition comes from Open Food Facts.';
+ route()}catch(e){$('#grid').textContent=e.message}})();
+$('#q').oninput=()=>{if(location.hash)location.hash='';else list()};$('#sort').onchange=list;addEventListener('hashchange',route);
+$('#grid').onchange=e=>{const id=e.target.dataset.id;if(!id)return;
+ if(e.target.checked){if(cmp.length>=2){e.target.checked=false;return}cmp.push(id)}else cmp=cmp.filter(x=>x!==id);bar()};
+$('#cbar').onclick=e=>{if(e.target.dataset.clear){cmp=[];bar();if($('#grid').children.length)list()}};
+$('#detail').onclick=e=>{const m=e.target.dataset.m;if(m){MODE=m;detail(D.find(x=>x.product_id===curId))}};
+</script></body></html>

@@ -1,0 +1,4 @@
+1. cd into this folder (needs g++, make, python3)
+2. make sample-data && make run
+3. make serve   -> open http://localhost:8000 and press Ctrl+Shift+R
+Real data: see README.md

@@ -1,0 +1,39 @@
+"""Builds 12 monthly price/size records per product around anchors. Fixed seed.
+~35% of products get a shrink event (size drops 5-20%, price stays flat) -> events_truth.csv."""
+import csv, random
+random.seed(7)
+def month_start(anchor, back):
+    y, m = int(anchor[:4]), int(anchor[5:7]) - back
+    while m < 1: m += 12; y -= 1
+    return f"{y}-{m:02d}-01"
+import statistics, sys
+cat = {r["product_id"]: r["category"] for r in csv.DictReader(open("products.csv"))}
+rows = list(csv.DictReader(open("price_anchors.csv")))
+done = [r for r in rows if r["price_inr"].strip()]
+if not done: sys.exit("No prices in price_anchors.csv. Fill price_inr, date, source=real for ~20 products first.")
+pp = lambda r: float(r["price_inr"]) / float(r["pack_size_g"]) * 100
+med = {c: statistics.median(pp(r) for r in done if cat[r["product_id"]] == c) for c in {cat[r["product_id"]] for r in done}}
+allmed, last = statistics.median(pp(r) for r in done), max(r["date"] for r in done)
+for r in rows:  # no hand-logged price: estimate from category median price per 100 g (synthetic)
+    if not r["price_inr"].strip():
+        r.update(price_inr=max(1, round(med.get(cat[r["product_id"]], allmed) * float(r["pack_size_g"]) / 100)), date=last, source="synthetic")
+anchors = {r["product_id"]: r for r in rows}
+hist, truth = [], []
+for pid, a in anchors.items():
+    price, size = float(a["price_inr"]), float(a["pack_size_g"])
+    shrink = random.random() < 0.35
+    k = random.randint(2, 9) if shrink else None   # months back: event happened k months ago
+    pct = random.choice([5, 10, 15, 20]) if shrink else 0
+    old_size = round(size / (1 - pct / 100)) if shrink else size
+    for m in range(12):  # m=0 is the anchor month (newest)
+        if shrink: p, s = price, (size if m < k else old_size)
+        else: p, s = max(1, round(price * (1 - 0.006 * m))), size
+        src = a["source"] if m == 0 else "synthetic"
+        hist.append([pid, month_start(a["date"], m), int(p), int(s), src])
+    if shrink:
+        truth.append([pid, month_start(a["date"], k - 1), "shrink", round((size - old_size) / old_size * 100, 1)])
+hist.sort(key=lambda r: (r[0], r[1]))
+for f, h, rows in [("price_history.csv", "product_id,date,price_inr,pack_size_g,source", hist),
+                   ("events_truth.csv", "product_id,date,type,size_change_pct", truth)]:
+    with open(f, "w", newline="") as fh: cw = csv.writer(fh, lineterminator="\n"); cw.writerow(h.split(",")); cw.writerows(rows)
+print(len(hist), "history rows,", len(truth), "shrink events")

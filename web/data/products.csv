@@ -1,0 +1,21 @@
+product_id,name,brand,category,barcode
+P001,Chips Sample 1,Sample Brand A,chips,8900000000001
+P002,Chips Sample 2,Sample Brand B,chips,8900000000002
+P003,Chips Sample 3,Sample Brand C,chips,8900000000003
+P004,Chips Sample 4,Sample Brand A,chips,8900000000004
+P005,Chips Sample 5,Sample Brand B,chips,8900000000005
+P006,Chips Sample 6,Sample Brand C,chips,8900000000006
+P007,Chips Sample 7,Sample Brand A,chips,8900000000007
+P008,Chips Sample 8,Sample Brand B,chips,8900000000008
+P009,Chips Sample 9,Sample Brand C,chips,8900000000009
+P010,Chips Sample 10,Sample Brand A,chips,8900000000010
+P011,Namkeen Sample 1,Sample Brand A,namkeen,8900000000011
+P012,Namkeen Sample 2,Sample Brand B,namkeen,8900000000012
+P013,Namkeen Sample 3,Sample Brand C,namkeen,8900000000013
+P014,Namkeen Sample 4,Sample Brand A,namkeen,8900000000014
+P015,Namkeen Sample 5,Sample Brand B,namkeen,8900000000015
+P016,Namkeen Sample 6,Sample Brand C,namkeen,8900000000016
+P017,Namkeen Sample 7,Sample Brand A,namkeen,8900000000017
+P018,Namkeen Sample 8,Sample Brand B,namkeen,8900000000018
+P019,Namkeen Sample 9,Sample Brand C,namkeen,8900000000019
+P020,Namkeen Sample 10,Sample Brand A,namkeen,8900000000020
