@@ -9,6 +9,7 @@ def load(name):
     x = json.load(open(os.path.join(O, name)))
     return x["products"] if isinstance(x, dict) else x   # engine_shrink wraps the array with brand_ranking
 
+# Ground truth is synthetic and generated with the same rule the detector uses, so this checks the code, not accuracy on real data.
 shrink = load("shrink_results.json")
 pred = {r["product_id"] for r in shrink if r["shrink"]["detected"]}
 truth = {r["product_id"]: r["date"] for r in csv.DictReader(open(os.path.join(D, "events_truth.csv")))}

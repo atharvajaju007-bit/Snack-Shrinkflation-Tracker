@@ -40,9 +40,10 @@ else:
 
 anchors = {r["product_id"]: r for r in rows}
 hist, truth = [], []
+SHRINK_SHARE = 0.35  # demo only; deliberately high so the detector is exercised; real shrinkflation affects a minority of products
 for pid, a in anchors.items():
     price, size = float(a["price_inr"]), float(a["pack_size_g"])
-    shrink = random.random() < 0.35
+    shrink = random.random() < SHRINK_SHARE
     k = random.randint(2, 9) if shrink else None   # months back: event happened k months ago
     pct = random.choice([5, 10, 15, 20]) if shrink else 0
     old_size = round(size / (1 - pct / 100)) if shrink else size
