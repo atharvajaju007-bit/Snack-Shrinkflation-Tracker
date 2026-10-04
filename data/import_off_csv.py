@@ -313,6 +313,9 @@ def main():
             action = overrides[bc]
             if action == "drop": return None
             elif action.startswith("recategorize:"): cat = action.split(":", 1)[1]
+            elif action.startswith("brand:"): 
+                brand = action.split(":", 1)[1]
+                b_can = get_canonical(brand) if brand else ""
             
         if bc in manual_prods:
             cat = manual_prods[bc]

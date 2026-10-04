@@ -27,19 +27,19 @@ P025,Chocolate Peanut Butter,Disano,chocolate,8904320075446
 P026,Ferrero Rocher,Ferrero rocher,chocolate,8000500126936
 P027,COCOA POWDER MEDIUM FAT COCOA POWDER,Hershey's,chocolate,8901071211161
 P028,Hersheys Hot Chocolate,Hershey's,chocolate,8901071702744
+P136,Hersheys Cocoa,Hershey's,chocolate,8901071702102
 P029,健達奇趣蛋(女孩版),Kinder,chocolate,80768258
 P030,Kitkat mini chocolate coated wafer,KitKat,chocolate,8901058005233
 P031,Lindt Excellence 70% Cocoa,Lindt,chocolate,3046920028004
 P032,CHOCOLATE PEANUT BUTTER,MYFITNESS,chocolate,8904327600337
 P033,Ragi Chocolate Cookie,Millet Bank,chocolate,8908017693234
-P034,toasted millet muesli dark chocolate and orange peel,Monsoon Harvest,chocolate,0784927149447
 P035,Dark chocolate peanut butter creamy,Pintola,chocolate,8908010900209
-P036,Protinex Chocolate Flavour,Protinex,chocolate,8906048501382
 P037,Ritter Sport Noir Noisettes Entières,Ritter Sport,chocolate,4000417224002
 P038,Dark Chocolate Peanut Spread - Crunchy,The Whole Truth,chocolate,8906143890152
 P039,Dairy Milk Silk Oreo,Xx:Mondelez International,chocolate,7622201762193
-P040,High Protein Oats Dark Chocolate,Yoga Bar,chocolate,8904335605737
+P080,galaxy milk chocolate smooth milk,mars International india pvt ltd,chocolate,8902433003707
 P041,Amul Taaza 1ltr,Amul,dairy,8901262150064
+P062,Amulya dairy whitener,Amulya,dairy,8901262090353
 P042,Standardized Milk,Arokya,dairy,8904057395107
 P043,Original Custard powder,Bird's,dairy,5000354908248
 P044,Butter Chakli,Charliee,dairy,19060477
@@ -57,19 +57,20 @@ P055,A2 Buffalo Milk,Sid’s Farm,dairy,8905694508257
 P056,Classic Pizza Sauce,The Gourmet Jar,dairy,0763846998411
 P057,Toned Milk,Thirumala,dairy,8906023644028
 P058,Verka Shakti Milk,Verka,dairy,8901826601209
-P059,Chocolate Isolate,Who Moved My Protein,dairy,8906126044282
-P060,milkmaid 100+ recipes,Xx:Nestle,dairy,8901058903959
+P079,Nestle Milkmaid Mini,Xx:Nestle,dairy,8901058021950
 P061,Real Almond Milk,137 Degrees,drinks,8854761951413
-P062,Amulya dairy whitener,Amulya,drinks,8901262090353
 P063,Packaged Drinking Water,Aquafina,drinks,8902080504060
 P064,Lemon Flavoured 2ltr,Campa,drinks,8904132952621
-P065,Sprite,Coca-Cola,drinks,3948764032707
-P066,maaza,Coco Cola,drinks,3948764092800
+P135,Cocacola zero,Coca-Cola,drinks,3948764012914
 P067,Protein Milkshake,Epigamia Turbo,drinks,8906059636615
 P068,Heritage Milk Shake,Heritage,drinks,8904089974844
+P132,Jeera Masala Soda,Kaycee,drinks,8908000682788
+P133,Kaycee English Lime & Lemon,Kaycee English,drinks,8908000682085
+P071,Limca,Limca,drinks,8901764052910
+P066,maaza,Maaza,drinks,3948764092800
+P134,Popping Bobba Lychee,Moi Soi,drinks,8906135191601
 P069,Swing Coconut Water,Paper Boat,drinks,8906080604690
 P070,frroti,Parle Agro,drinks,8902579103170
-P071,Limca,Pepsi,drinks,8901764052910
 P072,Mixed Fruit,Raw Pressery,drinks,8904258700748
 P073,activ 100% Coconut water,Real,drinks,8901207037795
 P074,Red bull sugar free,Red Bull,drinks,90162800
@@ -77,8 +78,6 @@ P075,Tender Coconut Water,Richyum,drinks,8938555026263
 P076,Mogu lychee,Sappe Public Company Limited,drinks,8850389100684
 P077,Sprite,Sprite,drinks,8901764032806
 P078,Thumbs Up 750ml pet,Thums Up,drinks,3948764042270
-P079,Nestle Milkmaid Mini,Xx:Nestle,drinks,8901058021950
-P080,galaxy milk chocolate smooth milk,mars International india pvt ltd,drinks,8902433003707
 P081,Death by chocolate Guilt free icecream cone,Go Zero,ice cream,4908419757941
 P082,Belgian Dark Chocolate Guilt Free Ice Cream Tub,Go Zero,ice cream,8908019757064
 P083,Chocolate Ice Cream,Kwality Walls,ice cream,8909106048928

@@ -19,7 +19,7 @@ void run_test_value_scorer() {
     assert(*vs.score(ps[1], no) == 50);
     assert(*vs.score(ps[2], no) == 0);          // dearest
     assert(*vs.score(ps[3], no) == 100);        // alone in its category: other categories do not affect it
-    assert(!vs.score(none, no).has_value());    // no price -> null, never a guess
+    assert(!vs.score(none, no));    // no price -> null, never a guess
     ShrinkEvent shrunk; shrunk.detected = true; shrunk.unit_price_change_pct = 25.0;
     assert(*vs.score(ps[0], shrunk) == 75);     // 100 - 25 penalty
     assert(*vs.score(ps[2], shrunk) == 0);      // clamped at 0
