@@ -12,17 +12,35 @@ static Snapshot snap(double kj, double sat, double sug, double salt, double fib,
 }
 int main() {
     // scorer: hand-computed. energy 2280->6, sat 13->10, sugar 2->0, salt 1.6*400=640->7 => neg 23; fibre 3->3; protein ignored (neg>=11) => raw 20
-    Score a = score_snapshot(snap(2280, 13, 2, 1.6, 3, 6));
+    Score a = score_snapshot("food", "name", snap(2280, 13, 2, 1.6, 3, 6));
     assert(a.raw == 20 && a.label == "think_twice" && a.score100 == 36);
     assert(a.reasons.front().nutrient == SAT && std::string(a.reasons.front().level) == "very_high");
     // healthy: energy 1700->5, sat 2->1 (>1 only), sugar 3->0, salt 0.8*400=320->3 => neg 9; fibre 8->5, protein 12->5 => raw -1 (grade A)
-    Score b = score_snapshot(snap(1700, 2, 3, 0.8, 8, 12));
+    Score b = score_snapshot("food", "name", snap(1700, 2, 3, 0.8, 8, 12));
     assert(b.raw == -1 && b.label == "healthy");
     // boundaries are strict: exactly 335 kJ earns 0 points, 336 earns 1
-    assert(score_snapshot(snap(335, 0, 0, 0, 0, 0)).raw == 0 && score_snapshot(snap(336, 0, 0, 0, 0, 0)).raw == 1);
+    assert(score_snapshot("food", "name", snap(335, 0, 0, 0, 0, 0)).raw == 0 && score_snapshot("food", "name", snap(336, 0, 0, 0, 0, 0)).raw == 1);
     // extremes stay in 0..100
-    assert(score_snapshot(snap(4000, 30, 60, 5, 0, 0)).score100 == 0);
-    assert(score_snapshot(snap(0, 0, 0, 0, 10, 20)).score100 == 91);   // best reachable: raw -10 (no fruit/veg points in data)
+    assert(score_snapshot("food", "name", snap(4000, 30, 60, 5, 0, 0)).score100 == 0);
+    assert(score_snapshot("food", "name", snap(0, 0, 0, 0, 10, 20)).score100 == 91);   // best reachable: raw -10 (no fruit/veg points in data)
+    
+    // Beverage tests
+    // Regular cola: energy 176 kJ, sat fat 0, sugars 10.6, salt 0.01, fibre 0, protein 0 -> energy 6 points, sugars 8 points, raw 14, grade E.
+    Score cola = score_snapshot("drinks", "cola", snap(176, 0, 10.6, 0.01, 0, 0));
+    assert(cola.raw == 14 && cola.grade == "E");
+    // The same cola numbers scored as a FOOD still give raw 2 and grade B (proves the food path is unchanged).
+    Score cola_as_food = score_snapshot("food", "cola", snap(176, 0, 10.6, 0.01, 0, 0));
+    assert(cola_as_food.raw == 2 && cola_as_food.grade == "B");
+    // Zero-sugar zero-energy drink (not water): raw 0, grade B.
+    Score zero_drink = score_snapshot("drinks", "diet drink", snap(0, 0, 0, 0, 0, 0));
+    assert(zero_drink.raw == 0 && zero_drink.grade == "B");
+    // A drink with 90 kJ and 4 g sugar: hand-compute the points from the verified tables and assert the grade.
+    // Energy 90kJ -> >60 and <=90 -> 3 pts. Sugar 4g -> >3 and <=4.5 -> 3 pts. Raw = 6. Grade = D.
+    Score drink_90 = score_snapshot("drinks", "juice", snap(90, 0, 4, 0, 0, 0));
+    assert(drink_90.raw == 6 && drink_90.grade == "D");
+    // Plain water
+    Score plain_water = score_snapshot("drinks", "Spring Water", snap(0, 0, 0, 0.01, 0, 0));
+    assert(plain_water.raw == 0 && plain_water.grade == "A");
     // hash: equal values equal hash, different value different hash
     assert(snapshot_hash(snap(1, 2, 3, 4, 5, 6)) == snapshot_hash(snap(1, 2, 3, 4, 5, 6)));
     assert(snapshot_hash(snap(1, 2, 3, 4, 5, 6)) != snapshot_hash(snap(1, 2, 3, 4.1, 5, 6)));

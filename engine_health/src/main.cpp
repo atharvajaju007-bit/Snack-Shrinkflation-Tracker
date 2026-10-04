@@ -22,7 +22,7 @@ int main(int argc, char** argv) {
         for (const Product& p : store.items()) {                 // pass 1: score the latest snapshot
             Entry e; e.id = p.id;
             if (!p.snaps.empty() && p.snaps.back().complete()) {
-                e.complete = true; e.score = score_snapshot(p.snaps.back()); e.values = p.snaps.back().v;
+                e.complete = true; e.score = score_snapshot(p.category, p.name, p.snaps.back()); e.values = p.snaps.back().v;
                 e.changes = nutrition_changes(p.snaps);
                 bench.add(p.category, e.score->score100);
             }

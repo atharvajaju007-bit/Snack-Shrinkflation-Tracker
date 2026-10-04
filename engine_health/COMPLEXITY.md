@@ -20,6 +20,8 @@ Why these choices
 - Hash gate: equal hashes skip the field-by-field comparison. Different hashes still need a diff to report which nutrient moved.
 
 Known limits
-- No fruit, vegetable or nut points (not in the data), so the best reachable score is 91, not 100.
+- (1) our data has no fruit, vegetable or nut content, so fruit juices grade harsher than the official Nutri-Score; and the best reachable score is 91, not 100.
+- (2) no sweetener data, so diet drinks may grade better than the official grade.
+- (3) dairy, cheese and fats still use the general-food tables, an approximation.
 - Changes compare the oldest and newest complete snapshots only. A rise and fall in between is not shown.
 - A nutrient with an old value of 0 has no percentage change and is left out of `nutrition_changes`.
