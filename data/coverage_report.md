@@ -1,117 +1,81 @@
 # Data Coverage Report
 
 ## Protein Powder
-**BELOW TARGET**
 - Product count: 11
-- Raw brand count: 8
 - Normalised brand count: 8
 - India-only brand count: 8
-- Brands selected: Bio-Engineered-Supplements-Nutrition, Ultimate-Nutrition, Prohance, The-Whole-Truth, The-Func-Lab, Myfitness, Optimum-Nutrition, Happy-Cultures
+- Brands selected: The Func Lab, Prohance, Optimum Nutrition, Happy Cultures, The Whole Truth, Bio Engineered Supplements & Nutrition, Ultimate Nutrition, Myfitness
 - Complete nutrition: 11
-- Images: 11
-- Worldwide fallback used: No
-- Expected Brands Found: None
-- Expected Brands Absent: MuscleBlaze, Optimum Nutrition, AS-IT-IS, Myprotein, Avvatar, Dymatize
+- Expected Brands Found: Optimum Nutrition
+- Expected Brands Absent: MuscleBlaze, AS-IT-IS, Myprotein, Avvatar, Dymatize
 
 ## Protein Bars
-**BELOW TARGET**
 - Product count: 6
-- Raw brand count: 4
 - Normalised brand count: 4
 - India-only brand count: 4
-- Brands selected: Bolt-Nutrition, The-Whole-Truth, Yoga-Bar, Superyou
+- Brands selected: The Whole Truth, Yoga Bar, Bolt Nutrition, Superyou
 - Complete nutrition: 6
-- Images: 6
-- Worldwide fallback used: No
-- Expected Brands Found: None
-- Expected Brands Absent: RiteBite, Yoga Bar, MuscleBlaze, The Whole Truth, Fast&Up
+- Expected Brands Found: Yoga Bar, The Whole Truth
+- Expected Brands Absent: RiteBite, MuscleBlaze, Fast&Up
 
 ## Ice Cream
-**BELOW TARGET**
 - Product count: 3
-- Raw brand count: 2
 - Normalised brand count: 2
 - India-only brand count: 2
-- Brands selected: Kwality-Walls, Go-Zero
+- Brands selected: Kwality Walls, Go Zero
 - Complete nutrition: 3
-- Images: 2
-- Worldwide fallback used: No
-- Expected Brands Found: None
-- Expected Brands Absent: Amul, Kwality Wall's, Vadilal, Havmor, Mother Dairy, Baskin-Robbins, Cream Bell
+- Expected Brands Found: Kwality Wall's
+- Expected Brands Absent: Amul, Vadilal, Havmor, Mother Dairy, Baskin-Robbins, Cream Bell
 
 ## Chocolate
-**BELOW TARGET**
-- Product count: 6
-- Raw brand count: 6
-- Normalised brand count: 6
-- India-only brand count: 6
-- Brands selected: Kitkat, Lindt, Amul, Alluvia-Chocolatier, Ritter-Sport, Ferrero-Rocher
-- Complete nutrition: 6
-- Images: 6
-- Worldwide fallback used: No
-- Expected Brands Found: Amul, Lindt
-- Expected Brands Dropped: Nestle (dropped), Mars (dropped)
-- Expected Brands Absent: Cadbury, Ferrero, Hershey's
+- Product count: 20
+- Normalised brand count: 19
+- India-only brand count: 19
+- Brands selected: KitKat, Amul, The Whole Truth, Ritter Sport, Lindt, Monsoon Harvest, Pintola, Kinder, Hershey's, Protinex, Alluvia Chocolatier, Cadbury, Aldi, Xx:Mondelez International, Ferrero rocher, Disano, MYFITNESS, Millet Bank, Yoga Bar
+- Complete nutrition: 20
+- Expected Brands Found: Cadbury, Amul, Hershey's, Lindt
+- Expected Brands Absent: Nestle, Ferrero, Mars
 
 ## Dairy
 - Product count: 20
-- Raw brand count: 37
-- Normalised brand count: 37
-- India-only brand count: 37
-- Brands selected: The-Gourmet-Jar, Delhaize, Charliee, Passendale, Lay's, Hershey's, Hatsun, Aashirvaad, Pintola, Goody, Amulya, Verka, Philadelphia-Original, Jaouda, Mother-Dairy, Bird-S, Marco, Amul, Alpino, Arokya
+- Normalised brand count: 25
+- India-only brand count: 25
+- Brands selected: Sid’s Farm, Amul, Hatsun, Passendale, Philadelphia Original, Charliee, The Gourmet Jar, Thirumala, Arokya, Bird's, Xx:Nestle, Mother Dairy, Nandini, Verka, Godrej Jersey, D'lecta, Delhaize, HATSUN, Who Moved My Protein, Jabsons
 - Complete nutrition: 20
-- Images: 20
-- Worldwide fallback used: No
-- Expected Brands Found: Amul, Verka
-- Expected Brands Dropped: Nestle (dropped)
-- Expected Brands Absent: Mother Dairy, Epigamia, Britannia, Milky Mist
+- Expected Brands Found: Amul, Mother Dairy, Verka
+- Expected Brands Absent: Nestle, Epigamia, Britannia, Milky Mist
 
 ## Namkeen
-- Product count: 20
-- Raw brand count: 23
-- Normalised brand count: 23
-- India-only brand count: 23
-- Brands selected: Byond-Snack, Too-Yumm, Happilo, Anand, Global-Choice, Balaji-Wafer, Bikaji, Chheda-S, Lay's, Uncle-Chipps, Bingo, Balaji-Wafers, Cheese-Flavor, Menu-Fraicheur, Kellanova, Balaji-Namkeen, Schani, Haldiram's, Miaow-Miaow, Kurkure
-- Complete nutrition: 20
-- Images: 19
-- Worldwide fallback used: No
-- Expected Brands Found: Haldiram's, Bikaji
-- Expected Brands Absent: Bikano, Balaji, Parle, Mirch Masala, Chheda's, Gopal
+- Product count: 11
+- Normalised brand count: 5
+- India-only brand count: 5
+- Brands selected: Global Choice, Anand, Bikaji, Balaji, Haldiram's
+- Complete nutrition: 11
+- Expected Brands Found: Haldiram's, Bikaji, Balaji
+- Expected Brands Absent: Bikano, Parle, Mirch Masala, Chheda's, Gopal
 
 ## Chips
-**BELOW TARGET**
-- Product count: 2
-- Raw brand count: 2
-- Normalised brand count: 2
-- India-only brand count: 2
-- Brands selected: Nic, Snackible
-- Complete nutrition: 2
-- Images: 1
-- Worldwide fallback used: No
-- Expected Brands Found: None
-- Expected Brands Dropped: Kurkure (dropped)
-- Expected Brands Absent: Lay's, Bingo, Uncle Chipps, Haldiram's, Balaji, Pringles, Too Yumm, Cornitos
+- Product count: 20
+- Normalised brand count: 14
+- India-only brand count: 14
+- Brands selected: Cornitos, Uncle Chipps, Let'S Try, Miaow Miaow, Too Yumm, Pringles, Bingo, Chheda's, Nic, Lay's, Byond Snack, Snackible, Balaji, Kurkure
+- Complete nutrition: 20
+- Expected Brands Found: Lay's, Kurkure, Bingo, Uncle Chipps, Balaji, Pringles, Too Yumm, Cornitos
+- Expected Brands Absent: Haldiram's
 
 ## Drinks
 - Product count: 20
-- Raw brand count: 25
-- Normalised brand count: 24
-- India-only brand count: 24
-- Brands selected: 137-Degrees, Thums Up, Richyum, Abbott, Campa, Coca-Cola-Company, Moi-Soi, Thumps-Up, Hershey's, Pepsi, Real, Brahmins, Sprite, Paper-Boat, Sappe-Public-Company-Limited, Coca-Cola, Aquafina-Is-Sold-By-Pepsico, Frooti, Raw-Pressery, Red-Bull
+- Normalised brand count: 25
+- India-only brand count: 25
+- Brands selected: Aquafina, mars International india pvt ltd, Pepsi, Campa, Raw Pressery, Amulya, Epigamia Turbo, Paper Boat, Xx:Nestle, Coca-Cola, Sprite, Parle Agro, Real, 137 Degrees, Coco Cola, Sappe Public Company Limited, Heritage, Richyum, Thums Up, Red Bull
 - Complete nutrition: 20
-- Images: 20
-- Worldwide fallback used: No
-- Expected Brands Found: Coca-Cola, Thums Up, Sprite, Pepsi, Frooti, Real
-- Expected Brands Dropped: Tropicana (dropped)
-- Expected Brands Absent: Limca, Maaza, Paper Boat, Red Bull, Monster
+- Expected Brands Found: Coca-Cola, Thums Up, Sprite, Pepsi, Real, Paper Boat, Red Bull
+- Expected Brands Absent: Limca, Maaza, Frooti, Tropicana, Monster
 
 ## Other
 - Product count: 20
-- Raw brand count: 47
-- Normalised brand count: 43
-- India-only brand count: 43
-- Brands selected: The-Paleo-Foods-Co, Chabrior, Shin-Ramyun, Samyang, Wai-Wai, Mrs-Bector-S-Cremica, Fine-Food, Britannia-Digestive, Britannia, Sunfeast, Chitale-Foods, Fit-Flex, Sunder, Babymonster-Oreo, Balaji-Wafers, Pran, Maggi, Nongshim, Stone-Fire, Anil
+- Normalised brand count: 44
+- India-only brand count: 44
+- Brands selected: Chitale Foods, GOODY, WAI WAI, Britannia, ALPINO, Samyang, Shin Ramyun, Balaji, Mrs. Bector's Cremica, Sunfeast, The Paleo Foods Co, Sunder, Marco, Anil, BABYMONSTER OREO, Pran, NONGSHIM, Chabrior, Fit & Flex, Fine Food
 - Complete nutrition: 20
-- Images: 20
-- Worldwide fallback used: No
 - Expected Brands Found: None
