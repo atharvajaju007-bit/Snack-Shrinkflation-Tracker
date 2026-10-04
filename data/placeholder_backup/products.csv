@@ -1,21 +1,109 @@
 product_id,name,brand,category,barcode
-P001,Chips Sample 1,Sample Brand A,chips,8900000000001
-P002,Chips Sample 2,Sample Brand B,chips,8900000000002
-P003,Chips Sample 3,Sample Brand C,chips,8900000000003
-P004,Chips Sample 4,Sample Brand A,chips,8900000000004
-P005,Chips Sample 5,Sample Brand B,chips,8900000000005
-P006,Chips Sample 6,Sample Brand C,chips,8900000000006
-P007,Chips Sample 7,Sample Brand A,chips,8900000000007
-P008,Chips Sample 8,Sample Brand B,chips,8900000000008
-P009,Chips Sample 9,Sample Brand C,chips,8900000000009
-P010,Chips Sample 10,Sample Brand A,chips,8900000000010
-P011,Namkeen Sample 1,Sample Brand A,namkeen,8900000000011
-P012,Namkeen Sample 2,Sample Brand B,namkeen,8900000000012
-P013,Namkeen Sample 3,Sample Brand C,namkeen,8900000000013
-P014,Namkeen Sample 4,Sample Brand A,namkeen,8900000000014
-P015,Namkeen Sample 5,Sample Brand B,namkeen,8900000000015
-P016,Namkeen Sample 6,Sample Brand C,namkeen,8900000000016
-P017,Namkeen Sample 7,Sample Brand A,namkeen,8900000000017
-P018,Namkeen Sample 8,Sample Brand B,namkeen,8900000000018
-P019,Namkeen Sample 9,Sample Brand C,namkeen,8900000000019
-P020,Namkeen Sample 10,Sample Brand A,namkeen,8900000000020
+P001,Chocochips,Nic,chips,8906082372603
+P002,Ragi Chips,Snackible,chips,8906151231862
+P003,Dark Chocolate Signature Hoi An,Alluvia-Chocolatier,chocolate,8938506900857
+P004,Amul Bitter Chocolate,Amul,chocolate,8901262070836
+P005,Ferrero Rocher,Ferrero-Rocher,chocolate,8000500126936
+P006,Kitkat mini chocolate coated wafer,Kitkat,chocolate,8901058005233
+P007,Lindt Excellence 70% Cocoa,Lindt,chocolate,3046920028004
+P008,Ritter Sport Noir Noisettes Entières,Ritter-Sport,chocolate,4000417224002
+P009,Mishti Doi,Aashirvaad,dairy,8901725117948
+P010,Natural Peanut Butter Crunch,Alpino,dairy,8906127550010
+P011,Amul Taaza 1ltr,Amul,dairy,8901262150064
+P012,Amulya dairy whitener,Amulya,dairy,8901262090353
+P013,Standardized Milk,Arokya,dairy,8904057395107
+P014,Original Custard powder,Bird-S,dairy,5000354908248
+P015,Butter Chakli,Charliee,dairy,19060477
+P016,Creme fraiche,Delhaize,dairy,5400119019149
+P017,Peanut Butter Creamy,Goody,dairy,6281014110013
+P018,Hatsun Curd,Hatsun,dairy,8904057396289
+P019,Hersheys milk shake almond flavor,Hershey's,dairy,8901071732451
+P020,Perly,Jaouda,dairy,6111242100992
+P021,Chips barbecue,Lay's,dairy,3168930007432
+P022,MARCO CRUNCHY PEANUT BUTTER,Marco,dairy,8908004415177
+P023,Mother dairy classic dahi,Mother-Dairy,dairy,8901648022169
+P024,Passendale classic,Passendale,dairy,5410942104158
+P025,Cheese Spread,Philadelphia-Original,dairy,7622210624918
+P026,Peanut Butter All Natural Creamy Unsweetened,Pintola,dairy,8908010900063
+P027,Classic Pizza Sauce,The-Gourmet-Jar,dairy,0763846998411
+P028,Verka Shakti Milk,Verka,dairy,8901826601209
+P029,Real Almond Milk,137-Degrees,drinks,8854761951413
+P030,Ensure Diabetes Care Vanilla Delight flavour,Abbott,drinks,8904145912315
+P031,Packaged Drinking Water,Aquafina-Is-Sold-By-Pepsico,drinks,8902080504060
+P032,Chukku Kappi,Brahmins,drinks,8906014086509
+P033,Lemon Flavoured 2ltr,Campa,drinks,8904132952621
+P034,maaza,Coca-Cola,drinks,3948764092800
+P035,Sprite,Coca-Cola-Company,drinks,3948764032707
+P036,frroti,Frooti,drinks,8902579103170
+P037,Hersheys Hot Chocolate,Hershey's,drinks,8901071702744
+P038,Popping Bobba Lychee,Moi-Soi,drinks,8906135191601
+P039,Swing Coconut Water,Paper-Boat,drinks,8906080604690
+P040,Limca,Pepsi,drinks,8901764052910
+P041,Mixed Fruit,Raw-Pressery,drinks,8904258700748
+P042,activ 100% Coconut water,Real,drinks,8901207037795
+P043,Red bull sugar free,Red-Bull,drinks,90162800
+P044,Tender Coconut Water,Richyum,drinks,8938555026263
+P045,Mogu lychee,Sappe-Public-Company-Limited,drinks,8850389100684
+P046,Sprite,Sprite,drinks,8901764032806
+P047,Thumbs Up 750ml pet,Thumps-Up,drinks,3948764042270
+P048,thums up,Thums Up,drinks,3948764042911
+P049,Death by chocolate Guilt free icecream cone,Go-Zero,ice cream,4908419757941
+P050,Belgian Dark Chocolate Guilt Free Ice Cream Tub,Go-Zero,ice cream,8908019757064
+P051,Chocolate Ice Cream,Kwality-Walls,ice cream,8909106048928
+P052,Jolliz Namkeen Harissa Chilli Potato Chips,Anand,namkeen,8906069612272
+P053,Balaji Farali Chivda,Balaji-Namkeen,namkeen,8906010500078
+P054,Stack Up - Simply Salted,Balaji-Wafer,namkeen,8906010502782
+P055,Masala sev murmura,Balaji-Wafers,namkeen,8906010501259
+P056,Soya Sticks,Bikaji,namkeen,8905950003892
+P057,Potato Chips Salted,Bingo,namkeen,8901725007096
+P058,Kerala Banana Chips,Byond-Snack,namkeen,0793591862453
+P059,Super ring,Cheese-Flavor,namkeen,9556023331597
+P060,Salt-n-Pepper Banana Chips,Chheda-S,namkeen,8904071700024
+P061,Jeera Cookies,Global-Choice,namkeen,0692058029630
+P062,Haldirams Khatta Meetha,Haldiram's,namkeen,8904004401189
+P063,100% natural premium whole cashew nuts,Happilo,namkeen,8906081123626
+P064,PRINGLES ( ORIGINAL ),Kellanova,namkeen,8886467122392
+P065,Kurkure,Kurkure,namkeen,8901491100519
+P066,Potato Chips Salted,Lay's,namkeen,6009510804782
+P067,Torti surimi,Menu-Fraicheur,namkeen,3564706633872
+P068,Miaow Chips Prawn Crackers,Miaow-Miaow,namkeen,9556345008573
+P069,Roasted Chana with skin,Schani,namkeen,4019041001057
+P070,Too yumm,Too-Yumm,namkeen,8906090572217
+P071,Potato chips (Spicy Treat flavour)20rs,Uncle-Chipps,namkeen,8901491435109
+P072,Roasted Short Vermicelli,Anil,other,8906042150029
+P073,Oreo Original (Vanilla),Babymonster-Oreo,other,8992760221028
+P074,Balaji Wafers Sev Murmura,Balaji-Wafers,other,8906010500214
+P075,The Original Bourbon Creme Biscuit with Chocolate,Britannia,other,8901063136441
+P076,Nutri Choice,Britannia-Digestive,other,8901063142015
+P077,Bolacha Manteiga Belgas,Chabrior,other,5604260227174
+P078,Instant Gulab Jamun mix,Chitale-Foods,other,8906002730018
+P079,Cantucci Toscani - Fine food,Fine-Food,other,7610827760259
+P080,Crunchy Granola,Fit-Flex,other,8908013252015
+P081,Maggi Masala Noodles,Maggi,other,8901058851304
+P082,Bourbo,Mrs-Bector-S-Cremica,other,8906078262178
+P083,SHIN RAMYUN kpoptészta,Nongshim,other,8801043150620
+P084,Dry Cake,Pran,other,0831730007065
+P085,Buldak HOT Chicken Flavor Ramen,Samyang,other,8801073115378
+P086,NONGSP 席 GOURMET SPICY SPICY & CREAMY FLAVOUR Toom,Shin-Ramyun,other,8801043018470
+P087,Naan rounds original,Stone-Fire,other,0890497000412
+P088,Marie go round,Sunder,other,8906152260885
+P089,Super Millets Ragi And Jowar Cookies,Sunfeast,other,8901725010805
+P090,Pecan & almond grain-free granola,The-Paleo-Foods-Co,other,2000000148087
+P091,X-press Instant Noodles Vegetable Flavour 70g,Wai-Wai,other,8906013030947
+P092,ProteinX Bar,Bolt-Nutrition,protein bars,0850041152776
+P093,Strawberry Creme,Superyou,protein bars,8908024977037
+P094,Peanut Butter Protein Bar,The-Whole-Truth,protein bars,8908013479122
+P095,Breakfast protein bar,Yoga-Bar,protein bars,8908005144359
+P096,Yoga Bar Protein Bar,Yoga-Bar,protein bars,8904335602385
+P097,Daily 10g Protein Bar,Yoga-Bar,protein bars,8904335602392
+P098,SYNTHA-6 Ultra Premium Protein Matrix Chocolate Milkshake,Bio-Engineered-Supplements-Nutrition,protein powder,0834266007202
+P099,Plant Protein - Mango,Happy-Cultures,protein powder,8908017087439
+P100,Dark Chocolate Peanut Butter with added Whey,Myfitness,protein powder,8904327601969
+P101,Optimum nutrition whey protein,Optimum-Nutrition,protein powder,0748927065725
+P102,Prohance - HP Vanilla Flavour,Prohance,protein powder,8901127034270
+P103,Whey Protein Isolate (Chocolate),The-Func-Lab,protein powder,8906199680257
+P104,Whey Protein Isolate (Unflavoured),The-Func-Lab,protein powder,8906199680905
+P105,Chocolate Protein Powder,The-Func-Lab,protein powder,8906199680554
+P106,Whey Protein Concentrate Unflavoured,The-Whole-Truth,protein powder,8906143891661
+P107,Pista Badaam Whey Protein,The-Whole-Truth,protein powder,8906143891784
+P108,Prostar 100% Whey Protein,Ultimate-Nutrition,protein powder,0099071001498

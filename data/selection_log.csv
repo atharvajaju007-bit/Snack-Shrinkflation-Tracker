@@ -1,159 +1,109 @@
-product_id,barcode,category,brand,from_india,completeness,has_img
-P001,8906010502782,chips,Balaji Wafer,1,0.7875,1
-P002,8901725007096,chips,Bingo,1,0.6875,1
-P003,0793591862453,chips,Byond Snack,1,0.7,1
-P004,8904071700024,chips,Chhedas,1,0.6875,1
-P005,8908001017855,chips,Cornitos,1,0.7,1
-P006,8901491361026,chips,Kurkure,1,1.1,1
-P007,8901491100519,chips,Kurkure,1,0.8,1
-P008,6009510804782,chips,Lays,1,0.8875,1
-P009,8901491101820,chips,Lays,1,0.7875,1
-P010,8901491000772,chips,Lays,1,0.6875,1
-P011,9556345008573,chips,Miaow Miaow,1,0.875,1
-P012,8886467122392,chips,Pringles,1,1.1,1
-P013,8906151231862,chips,Snackible,1,0.7875,1
-P014,8906090572149,chips,Too Yum,1,0.6,1
-P015,8906090572217,chips,Too yumm,1,0.6875,1
-P016,8906090572118,chips,Too yumm,1,0.5625,1
-P017,8901491435109,chips,Uncle Chipps,1,0.8875,1
-P018,8906161390580,chips,lets try,1,0.6875,1
-P019,8906082372603,chips,nic,1,0.5,0
-P020,8938506900857,chocolate,Alluvia Chocolatier,1,0.7875,1
-P021,8901262070836,chocolate,Amul,1,0.7,1
-P022,8000500126936,chocolate,Ferrero rocher,1,0.8875,1
-P023,8901058005233,chocolate,KitKat,1,0.7,1
-P024,3046920028004,chocolate,Lindt,1,0.8875,1
-P025,7622201762193,chocolate,Mondelez International,1,0.6875,1
-P026,4000417224002,chocolate,Ritter Sport,1,0.7875,1
-P027,8901725117948,dairy,Aashirvaad,1,0.8,1
-P028,8901262020039,dairy,Amul,1,0.9,1
-P029,8901262090353,dairy,Amulya,1,0.6875,1
-P030,8904057395107,dairy,Arokya,1,0.775,1
-P031,5000354908248,dairy,Birds,1,0.8,1
-P032,19060477,dairy,Charliee,1,0.8875,1
-P033,5400119019149,dairy,Delhaize,1,0.775,1
-P034,6281014110013,dairy,GOODY,1,0.7875,1
-P035,8904057396289,dairy,HATSUN,1,0.8,1
-P036,8901071732451,dairy,Hersheys,1,0.6875,1
-P037,8904067700304,dairy,Jabsons,1,0.6875,1
-P038,6111242100992,dairy,Jaouda,1,1.0625,1
-P039,3168930007432,dairy,Lays,1,0.8625,1
-P040,8901648022169,dairy,Mother Dairy,1,0.6875,1
-P041,8901058021950,dairy,Nestlé,1,0.6875,1
-P042,5410942104158,dairy,Passendale,1,0.7875,1
-P043,7622210624918,dairy,Philadelphia Original,1,1.0,1
-P044,0763846998411,dairy,The Gourmet Jar,1,0.6875,1
-P045,8901826601209,dairy,Verka,1,0.675,1
-P046,8902433003707,dairy,mars International india pvt ltd,1,0.7,1
-P047,8854761951413,drinks,137 Degrees,1,0.9875,1
-P048,8901030876998,drinks,Brooke Bond,1,0.5625,1
-P049,8901030985843,drinks,Brooke Bond is sold by Hindustan Unilever Ltd. (HUL),1,0.8875,1
-P050,3948764032707,drinks,Coca-Cola Company,1,0.6875,1
-P051,3948764012914,drinks,Cocacola,1,0.5875,1
-P052,8901036162514,drinks,Continental,1,0.675,1
-P053,8901071702744,drinks,Hersheys,1,0.6875,1
-P054,8901207037795,drinks,Real,1,0.8,1
-P055,8850389100684,drinks,Sappe Public Company Limited,1,0.9875,1
-P056,8901095004015,drinks,Society,1,0.5625,1
-P057,8901764032806,drinks,Sprite,1,0.6875,1
-P058,8901052030460,drinks,Tata Tea,1,0.5625,1
-P059,0723172769406,drinks,Teabox,1,0.575,1
-P060,3948764042270,drinks,Thumps up,1,0.6625,1
-P061,0701098279094,drinks,URBAN PLATTER,1,0.6875,1
-P062,8901205039357,drinks,Vahdam,1,0.6875,1
-P063,8901747001546,drinks,Wagh Bakri,1,0.675,1
-P064,12345678,drinks,bfgfg,1,0.675,1
-P065,3948764092800,drinks,coco-cola,1,0.6,1
-P066,3948764042911,drinks,thumsup,1,0.5875,1
-P067,5411188123415,ice cream,Alpro,0,0.775,1
-P068,7790580118143,ice cream,Arcor,0,0.8625,1
-P069,0604015635433,ice cream,BMXX-Bodymaxx SportsNutrition,0,0.7625,1
-P070,4056489375067,ice cream,Bon Gelati (Lidl),0,0.775,1
-P071,8000920461235,ice cream,Calippo,0,0.8625,1
-P072,20263768,ice cream,Deluxe Villa Gusto,0,0.6875,1
-P073,20163716,ice cream,Ernte KRONE,0,0.8875,1
-P074,8712566328352,ice cream,Fairy,0,0.9,1
-P075,3291330009307,ice cream,Floup,0,0.8625,1
-P076,4908419757941,ice cream,Go Zero,1,0.6875,1
-P077,8909106048928,ice cream,Kwality Walls,1,0.6625,0
-P078,8053178940038,ice cream,LEC,0,0.8,1
-P079,8712566340279,ice cream,Lusso,0,0.8875,1
-P080,7622300442507,ice cream,Mondelez International,0,0.7875,1
-P081,3415581153118,ice cream,Nestlé Häagen-Dazs,0,1.0,1
-P082,8712100889288,ice cream,Solero,0,0.7875,1
-P083,8711327374904,ice cream,Unilever Norge AS,0,1.0,1
-P084,20104375,ice cream,Vitasia,0,0.7875,1
-P085,20181673,ice cream,Woolworths Food,0,0.7875,1
-P086,8437020396011,ice cream,franui,0,0.8,1
-P087,8410494300074,namkeen,7up,0,0.6875,1
-P088,8906069612272,namkeen,Anand,1,0.6625,1
-P089,1358946343798,namkeen,BAKE PARLOR®,0,0.6625,1
-P090,8906010500078,namkeen,Balaji Namkeen,1,0.6875,1
-P091,8906010501259,namkeen,Balaji Wafers,1,0.8,1
-P092,0063039000267,namkeen,Cedars Deli,0,0.775,1
-P093,5026489477503,namkeen,Cofresh,0,0.6875,1
-P094,9001432002267,namkeen,Darbo,0,0.4625,1
-P095,50214228,namkeen,Duerr s,0,0.7875,1
-P096,5029396322775,namkeen,Fentimans,0,0.9875,1
-P097,0842234000643,namkeen,Gardein,0,0.6875,1
-P098,8904004400762,namkeen,Haldirams,1,0.8875,1
-P099,5000126093165,namkeen,Hartley s,0,0.7875,1
-P100,5010003064744,namkeen,Hovis,0,0.9,1
-P101,8410637112014,namkeen,Inés Rosales,0,0.85,1
-P102,0637793000902,namkeen,MacKays,0,0.85,1
-P103,00088749,namkeen,Marks & Spencer,0,0.8875,1
-P104,0011433152099,namkeen,Mirch Masala,0,0.6875,1
-P105,87170719,namkeen,Pepsico,0,0.5625,1
-P106,9100000764986,namkeen,Spar,0,0.675,1
-P107,8901063136441,other,Britannia,1,0.8,1
-P108,8901063142015,other,Britannia Digestive,1,0.7875,1
-P109,5604260227174,other,Chabrior,1,0.5875,1
-P110,0641837433199,other,Doctors Choice,1,0.7875,1
-P111,0004444444389,other,Eatrite,1,0.6875,1
-P112,7610827760259,other,Fine Food,1,0.9875,1
-P113,0692058029630,other,Global Choice,1,0.5,0
-P114,8901499010483,other,Kelloggs,1,1.0875,1
-P115,8901058009729,other,Maggi,1,0.8,1
-P116,8801043150620,other,NONGSHIM,1,0.9875,1
-P117,8901058851304,other,Nestlé,1,0.7875,1
-P118,0831730007065,other,Pran,1,0.8875,1
-P119,8901491103794,other,Quaker,1,0.9,1
-P120,8901088055772,other,Saffola,1,0.7,1
-P121,8801073115378,other,Samyang,1,0.7,1
-P122,8801043018470,other,Shin Ramyun,1,0.7875,1
-P123,0890497000412,other,Stone Fire,1,0.8,1
-P124,0946223490351,other,TATA Soulful,1,0.8875,1
-P125,2000000148087,other,The Paleo Foods Co,1,0.675,1
-P126,8901063142022,other,britannnia,1,0.7875,1
-P127,5430002742526,protein bars,4GOLD,0,0.6875,1
-P128,5024278003100,protein bars,BYRNNYLY,0,0.7875,1
-P129,5000159527118,protein bars,Be Kind Protein,0,0.875,1
-P130,0850041152776,protein bars,Bolt Nutrition,1,0.575,1
-P131,0722252601414,protein bars,Builders Protein,0,0.6875,1
-P132,4011800596323,protein bars,CORNEX,0,0.8875,1
-P133,3560071269722,protein bars,Carrefour,0,0.8,1
-P134,5391532124162,protein bars,Fullfill,0,0.7875,1
-P135,4260446586148,protein bars,Hej natural,0,0.7875,1
-P136,00002601,protein bars,Herbalife,0,0.9625,1
-P137,0786560557016,protein bars,Met Rx,0,0.6875,1
-P138,20955427,protein bars,Milbona,0,0.9875,1
-P139,5060088706022,protein bars,Naked.,0,0.9,1
-P140,3830059011316,protein bars,Proteini.si,0,0.7875,1
-P141,5900617034809,protein bars,Sante,0,0.875,1
-P142,8908024977037,protein bars,Superyou,1,0.6625,1
-P143,8908013479122,protein bars,The Whole Truth,1,0.7875,1
-P144,4056489207092,protein bars,Vegan,0,0.8875,1
-P145,8908005144359,protein bars,Yoga Bar,1,0.7,1
-P146,5060088700112,protein bars,nākd,0,0.8,1
-P147,0834266007202,protein powder,Bio-Engineered Supplements & Nutrition,1,0.7875,1
-P148,8908017087439,protein powder,Happy Cultures,1,0.6875,1
-P149,8904327601969,protein powder,Myfitness,1,0.6875,1
-P150,0748927065725,protein powder,Optimum nutrition,1,0.7,1
-P151,8901127034270,protein powder,Prohance,1,0.7875,1
-P152,8906199680257,protein powder,The Func Lab,1,0.475,1
-P153,8906199680905,protein powder,The Func Lab,1,0.475,1
-P154,8906199680554,protein powder,The Func Lab,1,0.4625,1
-P155,8906143891661,protein powder,The Whole Truth,1,0.6875,1
-P156,8906143891784,protein powder,The Whole Truth,1,0.6875,1
-P157,0099071001498,protein powder,Ultimate Nutrition,1,0.675,1
-P158,8906126044282,protein powder,Who Moved My Protein,1,0.6875,1
+product_id,barcode,category,brand,from_india,sold_in_india,completeness,has_img
+P001,8906082372603,chips,Nic,1,1,0.5,0
+P002,8906151231862,chips,Snackible,1,1,0.7875,1
+P003,8938506900857,chocolate,Alluvia-Chocolatier,1,1,0.7875,1
+P004,8901262070836,chocolate,Amul,1,1,0.7,1
+P005,8000500126936,chocolate,Ferrero-Rocher,1,1,0.8875,1
+P006,8901058005233,chocolate,Kitkat,1,1,0.7,1
+P007,3046920028004,chocolate,Lindt,1,1,0.8875,1
+P008,4000417224002,chocolate,Ritter-Sport,1,1,0.7875,1
+P009,8901725117948,dairy,Aashirvaad,1,1,0.8,1
+P010,8906127550010,dairy,Alpino,1,1,0.6875,1
+P011,8901262150064,dairy,Amul,1,1,0.6875,1
+P012,8901262090353,dairy,Amulya,1,1,0.6875,1
+P013,8904057395107,dairy,Arokya,1,1,0.775,1
+P014,5000354908248,dairy,Bird-S,1,1,0.8,1
+P015,19060477,dairy,Charliee,1,1,0.8875,1
+P016,5400119019149,dairy,Delhaize,1,1,0.775,1
+P017,6281014110013,dairy,Goody,1,1,0.7875,1
+P018,8904057396289,dairy,Hatsun,1,1,0.8,1
+P019,8901071732451,dairy,Hershey's,1,1,0.6875,1
+P020,6111242100992,dairy,Jaouda,1,1,1.0625,1
+P021,3168930007432,dairy,Lay's,1,1,0.8625,1
+P022,8908004415177,dairy,Marco,1,1,0.6875,1
+P023,8901648022169,dairy,Mother-Dairy,1,1,0.6875,1
+P024,5410942104158,dairy,Passendale,1,1,0.7875,1
+P025,7622210624918,dairy,Philadelphia-Original,1,1,1.0,1
+P026,8908010900063,dairy,Pintola,1,1,0.6875,1
+P027,0763846998411,dairy,The-Gourmet-Jar,1,1,0.6875,1
+P028,8901826601209,dairy,Verka,1,1,0.675,1
+P029,8854761951413,drinks,137-Degrees,1,1,0.9875,1
+P030,8904145912315,drinks,Abbott,1,1,0.6875,1
+P031,8902080504060,drinks,Aquafina-Is-Sold-By-Pepsico,1,1,0.8,1
+P032,8906014086509,drinks,Brahmins,1,1,0.575,1
+P033,8904132952621,drinks,Campa,1,1,0.7,1
+P034,3948764092800,drinks,Coca-Cola,1,1,0.6,1
+P035,3948764032707,drinks,Coca-Cola-Company,1,1,0.6875,1
+P036,8902579103170,drinks,Frooti,1,1,1.0,1
+P037,8901071702744,drinks,Hershey's,1,1,0.6875,1
+P038,8906135191601,drinks,Moi-Soi,1,1,0.6875,1
+P039,8906080604690,drinks,Paper-Boat,1,1,0.8,1
+P040,8901764052910,drinks,Pepsi,1,1,0.6875,1
+P041,8904258700748,drinks,Raw-Pressery,1,1,0.7875,1
+P042,8901207037795,drinks,Real,1,1,0.8,1
+P043,90162800,drinks,Red-Bull,1,1,0.9875,1
+P044,8938555026263,drinks,Richyum,1,1,0.8,1
+P045,8850389100684,drinks,Sappe-Public-Company-Limited,1,1,0.9875,1
+P046,8901764032806,drinks,Sprite,1,1,0.6875,1
+P047,3948764042270,drinks,Thumps-Up,1,1,0.6625,1
+P048,3948764042911,drinks,Thums Up,1,1,0.5875,1
+P049,4908419757941,ice cream,Go-Zero,1,1,0.6875,1
+P050,8908019757064,ice cream,Go-Zero,1,1,0.6875,1
+P051,8909106048928,ice cream,Kwality-Walls,1,1,0.6625,0
+P052,8906069612272,namkeen,Anand,1,1,0.6625,1
+P053,8906010500078,namkeen,Balaji-Namkeen,1,1,0.6875,1
+P054,8906010502782,namkeen,Balaji-Wafer,1,1,0.7875,1
+P055,8906010501259,namkeen,Balaji-Wafers,1,1,0.8,1
+P056,8905950003892,namkeen,Bikaji,1,1,0.6875,1
+P057,8901725007096,namkeen,Bingo,1,1,0.6875,1
+P058,0793591862453,namkeen,Byond-Snack,1,1,0.7,1
+P059,9556023331597,namkeen,Cheese-Flavor,1,1,0.7875,1
+P060,8904071700024,namkeen,Chheda-S,1,1,0.6875,1
+P061,0692058029630,namkeen,Global-Choice,1,1,0.5,0
+P062,8904004401189,namkeen,Haldiram's,1,1,0.775,1
+P063,8906081123626,namkeen,Happilo,1,1,0.6875,1
+P064,8886467122392,namkeen,Kellanova,1,1,1.1,1
+P065,8901491100519,namkeen,Kurkure,1,1,0.8,1
+P066,6009510804782,namkeen,Lay's,1,1,0.8875,1
+P067,3564706633872,namkeen,Menu-Fraicheur,1,1,0.6875,1
+P068,9556345008573,namkeen,Miaow-Miaow,1,1,0.875,1
+P069,4019041001057,namkeen,Schani,1,1,0.7875,1
+P070,8906090572217,namkeen,Too-Yumm,1,1,0.6875,1
+P071,8901491435109,namkeen,Uncle-Chipps,1,1,0.8875,1
+P072,8906042150029,other,Anil,1,1,0.7,1
+P073,8992760221028,other,Babymonster-Oreo,1,1,0.775,1
+P074,8906010500214,other,Balaji-Wafers,1,1,0.775,1
+P075,8901063136441,other,Britannia,1,1,0.8,1
+P076,8901063142015,other,Britannia-Digestive,1,1,0.7875,1
+P077,5604260227174,other,Chabrior,1,1,0.5875,1
+P078,8906002730018,other,Chitale-Foods,1,1,0.575,1
+P079,7610827760259,other,Fine-Food,1,1,0.9875,1
+P080,8908013252015,other,Fit-Flex,1,1,0.575,1
+P081,8901058851304,other,Maggi,1,1,0.7875,1
+P082,8906078262178,other,Mrs-Bector-S-Cremica,1,1,0.8,1
+P083,8801043150620,other,Nongshim,1,1,0.9875,1
+P084,0831730007065,other,Pran,1,1,0.8875,1
+P085,8801073115378,other,Samyang,1,1,0.7,1
+P086,8801043018470,other,Shin-Ramyun,1,1,0.7875,1
+P087,0890497000412,other,Stone-Fire,1,1,0.8,1
+P088,8906152260885,other,Sunder,1,1,0.7,1
+P089,8901725010805,other,Sunfeast,1,1,0.6875,1
+P090,2000000148087,other,The-Paleo-Foods-Co,1,1,0.675,1
+P091,8906013030947,other,Wai-Wai,1,1,0.8,1
+P092,0850041152776,protein bars,Bolt-Nutrition,1,1,0.575,1
+P093,8908024977037,protein bars,Superyou,1,1,0.6625,1
+P094,8908013479122,protein bars,The-Whole-Truth,1,1,0.7875,1
+P095,8908005144359,protein bars,Yoga-Bar,1,1,0.7,1
+P096,8904335602385,protein bars,Yoga-Bar,1,1,0.6875,1
+P097,8904335602392,protein bars,Yoga-Bar,1,1,0.6875,1
+P098,0834266007202,protein powder,Bio-Engineered-Supplements-Nutrition,1,1,0.7875,1
+P099,8908017087439,protein powder,Happy-Cultures,1,1,0.6875,1
+P100,8904327601969,protein powder,Myfitness,1,1,0.6875,1
+P101,0748927065725,protein powder,Optimum-Nutrition,1,1,0.7,1
+P102,8901127034270,protein powder,Prohance,1,1,0.7875,1
+P103,8906199680257,protein powder,The-Func-Lab,1,1,0.475,1
+P104,8906199680905,protein powder,The-Func-Lab,1,1,0.475,1
+P105,8906199680554,protein powder,The-Func-Lab,1,1,0.4625,1
+P106,8906143891661,protein powder,The-Whole-Truth,1,1,0.6875,1
+P107,8906143891784,protein powder,The-Whole-Truth,1,1,0.6875,1
+P108,0099071001498,protein powder,Ultimate-Nutrition,1,1,0.675,1

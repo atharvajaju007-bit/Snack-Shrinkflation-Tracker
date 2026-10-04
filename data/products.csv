@@ -1,159 +1,109 @@
 product_id,name,brand,category,barcode
-P001,Stack Up - Simply Salted,Balaji Wafer,chips,8906010502782
-P002,Potato Chips Salted,Bingo,chips,8901725007096
-P003,Kerala Banana Chips,Byond Snack,chips,0793591862453
-P004,Salt-n-Pepper Banana Chips,Chhedas,chips,8904071700024
-P005,Peri Peri Nacho Crisps,Cornitos,chips,8908001017855
-P006,Masala Munch,Kurkure,chips,8901491361026
-P007,Kurkure,Kurkure,chips,8901491100519
-P008,Potato Chips Salted,Lays,chips,6009510804782
-P009,lays,Lays,chips,8901491101820
-P010,Lays american onion 80gm,Lays,chips,8901491000772
-P011,Miaow Chips Prawn Crackers,Miaow Miaow,chips,9556345008573
-P012,PRINGLES ( ORIGINAL ),Pringles,chips,8886467122392
-P013,Ragi Chips,Snackible,chips,8906151231862
-P014,Karare Noodle Masala,Too Yum,chips,8906090572149
-P015,Too yumm,Too yumm,chips,8906090572217
-P016,Karare,Too yumm,chips,8906090572118
-P017,Potato chips (Spicy Treat flavour)20rs,Uncle Chipps,chips,8901491435109
-P018,Potato waffers,lets try,chips,8906161390580
-P019,Chocochips,nic,chips,8906082372603
-P020,Dark Chocolate Signature Hoi An,Alluvia Chocolatier,chocolate,8938506900857
-P021,Amul Bitter Chocolate,Amul,chocolate,8901262070836
-P022,Ferrero Rocher,Ferrero rocher,chocolate,8000500126936
-P023,Kitkat mini chocolate coated wafer,KitKat,chocolate,8901058005233
-P024,Lindt Excellence 70% Cocoa,Lindt,chocolate,3046920028004
-P025,Dairy Milk Silk Oreo,Mondelez International,chocolate,7622201762193
-P026,Ritter Sport Noir Noisettes Entières,Ritter Sport,chocolate,4000417224002
-P027,Mishti Doi,Aashirvaad,dairy,8901725117948
-P028,Amul cheese,Amul,dairy,8901262020039
-P029,Amulya dairy whitener,Amulya,dairy,8901262090353
-P030,Standardized Milk,Arokya,dairy,8904057395107
-P031,Original Custard powder,Birds,dairy,5000354908248
-P032,Butter Chakli,Charliee,dairy,19060477
-P033,Creme fraiche,Delhaize,dairy,5400119019149
-P034,Peanut Butter Creamy,GOODY,dairy,6281014110013
-P035,Hatsun Curd,HATSUN,dairy,8904057396289
-P036,Hersheys milk shake almond flavor,Hersheys,dairy,8901071732451
-P037,Classic Hand Roasted Peanuts,Jabsons,dairy,8904067700304
-P038,Perly,Jaouda,dairy,6111242100992
-P039,Chips barbecue,Lays,dairy,3168930007432
-P040,Mother dairy classic dahi,Mother Dairy,dairy,8901648022169
-P041,Nestle Milkmaid Mini,Nestlé,dairy,8901058021950
-P042,Passendale classic,Passendale,dairy,5410942104158
-P043,Cheese Spread,Philadelphia Original,dairy,7622210624918
-P044,Classic Pizza Sauce,The Gourmet Jar,dairy,0763846998411
-P045,Verka Shakti Milk,Verka,dairy,8901826601209
-P046,galaxy milk chocolate smooth milk,mars International india pvt ltd,dairy,8902433003707
-P047,Real Almond Milk,137 Degrees,drinks,8854761951413
-P048,Red Label,Brooke Bond,drinks,8901030876998
-P049,3 Roses,Brooke Bond is sold by Hindustan Unilever Ltd. (HUL),drinks,8901030985843
-P050,Sprite,Coca-Cola Company,drinks,3948764032707
-P051,Cocacola zero,Cocacola,drinks,3948764012914
-P052,Super Strong Blend Coffee,Continental,drinks,8901036162514
-P053,Hersheys Hot Chocolate,Hersheys,drinks,8901071702744
-P054,activ 100% Coconut water,Real,drinks,8901207037795
-P055,Mogu lychee,Sappe Public Company Limited,drinks,8850389100684
-P056,Society tea,Society,drinks,8901095004015
-P057,Sprite,Sprite,drinks,8901764032806
-P058,premium desh ki chai,Tata Tea,drinks,8901052030460
-P059,Bombay Cutting Chai,Teabox,drinks,0723172769406
-P060,Thumbs Up 750ml pet,Thumps up,drinks,3948764042270
-P061,Cheddar Cheeze Style Seasoning,URBAN PLATTER,drinks,0701098279094
-P062,Vahdam Matcha Green Tea,Vahdam,drinks,8901205039357
-P063,Wagh Bakri tea,Wagh Bakri,drinks,8901747001546
-P064,dsdsds,bfgfg,drinks,12345678
-P065,maaza,coco-cola,drinks,3948764092800
-P066,thums up,thumsup,drinks,3948764042911
-P067,Hazelnut Chocolate,Alpro,ice cream,5411188123415
-P068,Helado Bon o Bon,Arcor,ice cream,7790580118143
-P069,RICE CREAM Chocolate Ice Cream,BMXX-Bodymaxx SportsNutrition,ice cream,0604015635433
-P070,Ice Cream (Classic),Bon Gelati (Lidl),ice cream,4056489375067
-P071,Calippo parfum cola,Calippo,ice cream,8000920461235
-P072,deluxe,Deluxe Villa Gusto,ice cream,20263768
-P073,Champignons de Paris,Ernte KRONE,ice cream,20163716
-P074,MAGNUM Glace Bâtonnet Classic 4x110ml,Fairy,ice cream,8712566328352
-P075,Glaçon goût virgin mojito,Floup,ice cream,3291330009307
-P076,Death by chocolate Guilt free icecream cone,Go Zero,ice cream,4908419757941
-P077,Chocolate Ice Cream,Kwality Walls,ice cream,8909106048928
-P078,Peanut Caramel Tango,LEC,ice cream,8053178940038
-P079,Magnum Classic,Lusso,ice cream,8712566340279
-P080,Oreo Blueberry Ice Cream,Mondelez International,ice cream,7622300442507
-P081,Crème glacée Pralines & Cream,Nestlé Häagen-Dazs,ice cream,3415581153118
-P082,Solero Batonnet Glace Parfum Exotic 3x90ml,Solero,ice cream,8712100889288
-P083,Non-Dairy Cookies on Cookie Dough 465 ml,Unilever Norge AS,ice cream,8711327374904
-P084,Ice cream Dragon Fruit,Vitasia,ice cream,20104375
-P085,Chickpeas in brine,Woolworths Food,ice cream,20181673
-P086,FRAMBUESAS BAÑADAS EN CHOCOLATE BLANCO Y LECHE,franui,ice cream,8437020396011
-P087,Seven-up,7up,namkeen,8410494300074
-P088,Jolliz Namkeen Harissa Chilli Potato Chips,Anand,namkeen,8906069612272
-P089,Seven Spice Macaroni,BAKE PARLOR®,namkeen,1358946343798
-P090,Balaji Farali Chivda,Balaji Namkeen,namkeen,8906010500078
-P091,Masala sev murmura,Balaji Wafers,namkeen,8906010501259
-P092,Mediterranean Seven Spice Hummus,Cedars Deli,namkeen,0063039000267
-P093,Sev Mamra & Peanuts,Cofresh,namkeen,5026489477503
-P094,Seville Bitter Orange,Darbo,namkeen,9001432002267
-P095,Seville Orange Thick Cut Marmalade,Duerr s,namkeen,50214228
-P096,Mandarin and Seville Orange Jigger,Fentimans,namkeen,5029396322775
-P097,plant-based seven grain chickn tenders,Gardein,namkeen,0842234000643
-P098,Haldirams Alu Bhujia,Haldirams,namkeen,8904004400762
-P099,MaMade Thin Cut Seville Oranges,Hartley s,namkeen,5000126093165
-P100,Seed Sensations Seven Seeds,Hovis,namkeen,5010003064744
-P101,Original Sevilla Torta,Inés Rosales,namkeen,8410637112014
-P102,Seville Orange Marmalade,MacKays,namkeen,0637793000902
-P103,Dolly Mixtures,Marks & Spencer,namkeen,00088749
-P104,Nylon Thin Sev,Mirch Masala,namkeen,0011433152099
-P105,Seven 7,Pepsico,namkeen,87170719
-P106,Sevilla & Valencia Orange,Spar,namkeen,9100000764986
-P107,The Original Bourbon Creme Biscuit with Chocolate,Britannia,other,8901063136441
-P108,Nutri Choice,Britannia Digestive,other,8901063142015
-P109,Bolacha Manteiga Belgas,Chabrior,other,5604260227174
-P110,Protein Oats,Doctors Choice,other,0641837433199
-P111,Ragi Squares,Eatrite,other,0004444444389
-P112,Cantucci Toscani - Fine food,Fine Food,other,7610827760259
-P113,Jeera Cookies,Global Choice,other,0692058029630
-P114,Kelloggs,Kelloggs,other,8901499010483
-P115,Masala Veg Atta Noodles,Maggi,other,8901058009729
-P116,SHIN RAMYUN kpoptészta,NONGSHIM,other,8801043150620
-P117,Maggi Masala Noodles,Nestlé,other,8901058851304
-P118,Dry Cake,Pran,other,0831730007065
-P119,Quaker oats,Quaker,other,8901491103794
-P120,Oats,Saffola,other,8901088055772
-P121,Buldak HOT Chicken Flavor Ramen,Samyang,other,8801073115378
-P122,NONGSP 席 GOURMET SPICY SPICY & CREAMY FLAVOUR Toom,Shin Ramyun,other,8801043018470
-P123,Naan rounds original,Stone Fire,other,0890497000412
-P124,Millet Muesli,TATA Soulful,other,0946223490351
-P125,Pecan & almond grain-free granola,The Paleo Foods Co,other,2000000148087
-P126,Britannia Nutrichoice Digestive,britannnia,other,8901063142022
-P127,Crispy Energy Bar Raspberry,4GOLD,protein bars,5430002742526
-P128,Wholebake Pecan Flapjack,BYRNNYLY,protein bars,5024278003100
-P129,Dark Chocolate Nut,Be Kind Protein,protein bars,5000159527118
-P130,ProteinX Bar,Bolt Nutrition,protein bars,0850041152776
-P131,Chocolate Peanut Butter Protein Bar,Builders Protein,protein bars,0722252601414
-P132,Protein bar Vanilla & White Choc,CORNEX,protein bars,4011800596323
-P133,Barre PROTEIN Graines & chocolat,Carrefour,protein bars,3560071269722
-P134,Chocolate and Hazelnut,Fullfill,protein bars,5391532124162
-P135,Crispy Protein Bar crunchy brownie,Hej natural,protein bars,4260446586148
-P136,Proteinbar with lemon flavour,Herbalife,protein bars,00002601
-P137,Big cookie crunch bars,Met Rx,protein bars,0786560557016
-P138,Tvarohová tyčinka Protein,Milbona,protein bars,20955427
-P139,NAKD Cacahuètes - 140g (4x1p),Naked.,protein bars,5060088706022
-P140,protein bar milk chocolate,Proteini.si,protein bars,3830059011316
-P141,Vitamin coconut bar,Sante,protein bars,5900617034809
-P142,Strawberry Creme,Superyou,protein bars,8908024977037
-P143,Peanut Butter Protein Bar,The Whole Truth,protein bars,8908013479122
-P144,Protein Bar Chocolate-Brownie Geschmack,Vegan,protein bars,4056489207092
-P145,Breakfast protein bar,Yoga Bar,protein bars,8908005144359
-P146,PROTEIN BARS COCOA HAZELNUT,nākd,protein bars,5060088700112
-P147,SYNTHA-6 Ultra Premium Protein Matrix Chocolate Milkshake,Bio-Engineered Supplements & Nutrition,protein powder,0834266007202
-P148,Plant Protein - Mango,Happy Cultures,protein powder,8908017087439
-P149,Dark Chocolate Peanut Butter with added Whey,Myfitness,protein powder,8904327601969
-P150,Optimum nutrition whey protein,Optimum nutrition,protein powder,0748927065725
-P151,Prohance - HP Vanilla Flavour,Prohance,protein powder,8901127034270
-P152,Whey Protein Isolate (Chocolate),The Func Lab,protein powder,8906199680257
-P153,Whey Protein Isolate (Unflavoured),The Func Lab,protein powder,8906199680905
-P154,Chocolate Protein Powder,The Func Lab,protein powder,8906199680554
-P155,Whey Protein Concentrate Unflavoured,The Whole Truth,protein powder,8906143891661
-P156,Pista Badaam Whey Protein,The Whole Truth,protein powder,8906143891784
-P157,Prostar 100% Whey Protein,Ultimate Nutrition,protein powder,0099071001498
-P158,Chocolate Isolate,Who Moved My Protein,protein powder,8906126044282
+P001,Chocochips,Nic,chips,8906082372603
+P002,Ragi Chips,Snackible,chips,8906151231862
+P003,Dark Chocolate Signature Hoi An,Alluvia-Chocolatier,chocolate,8938506900857
+P004,Amul Bitter Chocolate,Amul,chocolate,8901262070836
+P005,Ferrero Rocher,Ferrero-Rocher,chocolate,8000500126936
+P006,Kitkat mini chocolate coated wafer,Kitkat,chocolate,8901058005233
+P007,Lindt Excellence 70% Cocoa,Lindt,chocolate,3046920028004
+P008,Ritter Sport Noir Noisettes Entières,Ritter-Sport,chocolate,4000417224002
+P009,Mishti Doi,Aashirvaad,dairy,8901725117948
+P010,Natural Peanut Butter Crunch,Alpino,dairy,8906127550010
+P011,Amul Taaza 1ltr,Amul,dairy,8901262150064
+P012,Amulya dairy whitener,Amulya,dairy,8901262090353
+P013,Standardized Milk,Arokya,dairy,8904057395107
+P014,Original Custard powder,Bird-S,dairy,5000354908248
+P015,Butter Chakli,Charliee,dairy,19060477
+P016,Creme fraiche,Delhaize,dairy,5400119019149
+P017,Peanut Butter Creamy,Goody,dairy,6281014110013
+P018,Hatsun Curd,Hatsun,dairy,8904057396289
+P019,Hersheys milk shake almond flavor,Hershey's,dairy,8901071732451
+P020,Perly,Jaouda,dairy,6111242100992
+P021,Chips barbecue,Lay's,dairy,3168930007432
+P022,MARCO CRUNCHY PEANUT BUTTER,Marco,dairy,8908004415177
+P023,Mother dairy classic dahi,Mother-Dairy,dairy,8901648022169
+P024,Passendale classic,Passendale,dairy,5410942104158
+P025,Cheese Spread,Philadelphia-Original,dairy,7622210624918
+P026,Peanut Butter All Natural Creamy Unsweetened,Pintola,dairy,8908010900063
+P027,Classic Pizza Sauce,The-Gourmet-Jar,dairy,0763846998411
+P028,Verka Shakti Milk,Verka,dairy,8901826601209
+P029,Real Almond Milk,137-Degrees,drinks,8854761951413
+P030,Ensure Diabetes Care Vanilla Delight flavour,Abbott,drinks,8904145912315
+P031,Packaged Drinking Water,Aquafina-Is-Sold-By-Pepsico,drinks,8902080504060
+P032,Chukku Kappi,Brahmins,drinks,8906014086509
+P033,Lemon Flavoured 2ltr,Campa,drinks,8904132952621
+P034,maaza,Coca-Cola,drinks,3948764092800
+P035,Sprite,Coca-Cola-Company,drinks,3948764032707
+P036,frroti,Frooti,drinks,8902579103170
+P037,Hersheys Hot Chocolate,Hershey's,drinks,8901071702744
+P038,Popping Bobba Lychee,Moi-Soi,drinks,8906135191601
+P039,Swing Coconut Water,Paper-Boat,drinks,8906080604690
+P040,Limca,Pepsi,drinks,8901764052910
+P041,Mixed Fruit,Raw-Pressery,drinks,8904258700748
+P042,activ 100% Coconut water,Real,drinks,8901207037795
+P043,Red bull sugar free,Red-Bull,drinks,90162800
+P044,Tender Coconut Water,Richyum,drinks,8938555026263
+P045,Mogu lychee,Sappe-Public-Company-Limited,drinks,8850389100684
+P046,Sprite,Sprite,drinks,8901764032806
+P047,Thumbs Up 750ml pet,Thumps-Up,drinks,3948764042270
+P048,thums up,Thums Up,drinks,3948764042911
+P049,Death by chocolate Guilt free icecream cone,Go-Zero,ice cream,4908419757941
+P050,Belgian Dark Chocolate Guilt Free Ice Cream Tub,Go-Zero,ice cream,8908019757064
+P051,Chocolate Ice Cream,Kwality-Walls,ice cream,8909106048928
+P052,Jolliz Namkeen Harissa Chilli Potato Chips,Anand,namkeen,8906069612272
+P053,Balaji Farali Chivda,Balaji-Namkeen,namkeen,8906010500078
+P054,Stack Up - Simply Salted,Balaji-Wafer,namkeen,8906010502782
+P055,Masala sev murmura,Balaji-Wafers,namkeen,8906010501259
+P056,Soya Sticks,Bikaji,namkeen,8905950003892
+P057,Potato Chips Salted,Bingo,namkeen,8901725007096
+P058,Kerala Banana Chips,Byond-Snack,namkeen,0793591862453
+P059,Super ring,Cheese-Flavor,namkeen,9556023331597
+P060,Salt-n-Pepper Banana Chips,Chheda-S,namkeen,8904071700024
+P061,Jeera Cookies,Global-Choice,namkeen,0692058029630
+P062,Haldirams Khatta Meetha,Haldiram's,namkeen,8904004401189
+P063,100% natural premium whole cashew nuts,Happilo,namkeen,8906081123626
+P064,PRINGLES ( ORIGINAL ),Kellanova,namkeen,8886467122392
+P065,Kurkure,Kurkure,namkeen,8901491100519
+P066,Potato Chips Salted,Lay's,namkeen,6009510804782
+P067,Torti surimi,Menu-Fraicheur,namkeen,3564706633872
+P068,Miaow Chips Prawn Crackers,Miaow-Miaow,namkeen,9556345008573
+P069,Roasted Chana with skin,Schani,namkeen,4019041001057
+P070,Too yumm,Too-Yumm,namkeen,8906090572217
+P071,Potato chips (Spicy Treat flavour)20rs,Uncle-Chipps,namkeen,8901491435109
+P072,Roasted Short Vermicelli,Anil,other,8906042150029
+P073,Oreo Original (Vanilla),Babymonster-Oreo,other,8992760221028
+P074,Balaji Wafers Sev Murmura,Balaji-Wafers,other,8906010500214
+P075,The Original Bourbon Creme Biscuit with Chocolate,Britannia,other,8901063136441
+P076,Nutri Choice,Britannia-Digestive,other,8901063142015
+P077,Bolacha Manteiga Belgas,Chabrior,other,5604260227174
+P078,Instant Gulab Jamun mix,Chitale-Foods,other,8906002730018
+P079,Cantucci Toscani - Fine food,Fine-Food,other,7610827760259
+P080,Crunchy Granola,Fit-Flex,other,8908013252015
+P081,Maggi Masala Noodles,Maggi,other,8901058851304
+P082,Bourbo,Mrs-Bector-S-Cremica,other,8906078262178
+P083,SHIN RAMYUN kpoptészta,Nongshim,other,8801043150620
+P084,Dry Cake,Pran,other,0831730007065
+P085,Buldak HOT Chicken Flavor Ramen,Samyang,other,8801073115378
+P086,NONGSP 席 GOURMET SPICY SPICY & CREAMY FLAVOUR Toom,Shin-Ramyun,other,8801043018470
+P087,Naan rounds original,Stone-Fire,other,0890497000412
+P088,Marie go round,Sunder,other,8906152260885
+P089,Super Millets Ragi And Jowar Cookies,Sunfeast,other,8901725010805
+P090,Pecan & almond grain-free granola,The-Paleo-Foods-Co,other,2000000148087
+P091,X-press Instant Noodles Vegetable Flavour 70g,Wai-Wai,other,8906013030947
+P092,ProteinX Bar,Bolt-Nutrition,protein bars,0850041152776
+P093,Strawberry Creme,Superyou,protein bars,8908024977037
+P094,Peanut Butter Protein Bar,The-Whole-Truth,protein bars,8908013479122
+P095,Breakfast protein bar,Yoga-Bar,protein bars,8908005144359
+P096,Yoga Bar Protein Bar,Yoga-Bar,protein bars,8904335602385
+P097,Daily 10g Protein Bar,Yoga-Bar,protein bars,8904335602392
+P098,SYNTHA-6 Ultra Premium Protein Matrix Chocolate Milkshake,Bio-Engineered-Supplements-Nutrition,protein powder,0834266007202
+P099,Plant Protein - Mango,Happy-Cultures,protein powder,8908017087439
+P100,Dark Chocolate Peanut Butter with added Whey,Myfitness,protein powder,8904327601969
+P101,Optimum nutrition whey protein,Optimum-Nutrition,protein powder,0748927065725
+P102,Prohance - HP Vanilla Flavour,Prohance,protein powder,8901127034270
+P103,Whey Protein Isolate (Chocolate),The-Func-Lab,protein powder,8906199680257
+P104,Whey Protein Isolate (Unflavoured),The-Func-Lab,protein powder,8906199680905
+P105,Chocolate Protein Powder,The-Func-Lab,protein powder,8906199680554
+P106,Whey Protein Concentrate Unflavoured,The-Whole-Truth,protein powder,8906143891661
+P107,Pista Badaam Whey Protein,The-Whole-Truth,protein powder,8906143891784
+P108,Prostar 100% Whey Protein,Ultimate-Nutrition,protein powder,0099071001498
