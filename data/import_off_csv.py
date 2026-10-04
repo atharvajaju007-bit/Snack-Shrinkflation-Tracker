@@ -517,7 +517,37 @@ def main():
         selected_products.extend(cat_selected)
         
     selected_products.sort(key=lambda x: (x["cat"], x["final_brand"]))
-    for i, p in enumerate(selected_products): p["product_id"] = f"P{i+1:03d}"
+    
+    registry = {}
+    max_id = 0
+    if os.path.exists("data/id_registry.csv"):
+        with open("data/id_registry.csv", "r", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                registry[r["barcode"]] = r["product_id"]
+                try:
+                    num = int(r["product_id"].replace("P", ""))
+                    if num > max_id: max_id = num
+                except:
+                    pass
+                    
+    selected_barcodes = set()
+    for p in selected_products:
+        bc = p["barcode"]
+        selected_barcodes.add(bc)
+        if bc in registry:
+            p["product_id"] = registry[bc]
+        else:
+            max_id += 1
+            pid = f"P{max_id:03d}"
+            registry[bc] = pid
+            p["product_id"] = pid
+            
+    with open("data/id_registry.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["barcode", "product_id", "active"])
+        for bc, pid in registry.items():
+            active = 1 if bc in selected_barcodes else 0
+            w.writerow([bc, pid, active])
         
     backup_dir = "data/placeholder_backup"
     os.makedirs(backup_dir, exist_ok=True)
@@ -553,8 +583,8 @@ def main():
         nuts.append(row)
     write_csv("nutrition.csv", ["product_id","valid_from","energy_kj","sat_fat_g","sugars_g","salt_g","fibre_g","protein_g","is_complete"], nuts)
     
-    anchors = [[p["product_id"], "", "", p["pack_size"], ""] for p in selected_products]
-    write_csv("price_anchors.csv", ["product_id","date","price_inr","pack_size_g","source"], anchors)
+    anchors = [[p["barcode"], p["product_id"], "", "", p["pack_size"], ""] for p in selected_products]
+    write_csv("price_anchors.csv", ["barcode","product_id","date","price_inr","pack_size_g","source"], anchors)
     
     ns = [[p["product_id"], p["nutriscore"]] for p in selected_products]
     write_csv("off_nutriscore.csv", ["product_id","grade"], ns)
