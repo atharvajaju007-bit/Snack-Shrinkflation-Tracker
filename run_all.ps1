@@ -1,9 +1,23 @@
 param (
-    [ValidateSet("test", "run", "eval", "serve", "all")]
-    [string]$Task = "all"
+    [ValidateSet("test", "run", "eval", "serve", "data", "all")]
+    [string]$Task = "all",
+    [switch]$RealOnly   # leave the synthetic demo records out
 )
 
 $ErrorActionPreference = "Stop"
+
+# Ensure a working 64-bit g++ compiler is prioritized in PATH if present
+$candidateGccPaths = @(
+    "C:\Users\VINOD\scoop\apps\gcc\current\bin",
+    "C:\Users\VINOD\AppData\Local\Microsoft\WinGet\Packages\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\mingw64\bin",
+    "C:\Users\VINOD\Downloads\x86_64-15.2.0-release-posix-seh-ucrt-rt_v13-rev0\mingw64\bin"
+)
+foreach ($gccDir in $candidateGccPaths) {
+    if (Test-Path (Join-Path $gccDir "g++.exe")) {
+        $env:PATH = "$gccDir;" + $env:PATH
+        break
+    }
+}
 
 function Check-Command {
     param([string]$cmd)
@@ -54,8 +68,13 @@ if ($Task -in @("all", "test", "run")) {
 }
 
 if ($Task -in @("all", "test")) {
-    Run-Step { cd engine_shrink; .\run_tests.exe } "Run engine_shrink tests"
-    Run-Step { cd engine_health; .\test_health.exe } "Run engine_health tests"
+    Run-Step { pushd engine_shrink; .\run_tests.exe; popd } "Run engine_shrink tests"
+    Run-Step { pushd engine_health; .\test_health.exe; popd } "Run engine_health tests"
+}
+
+if ($Task -in @("all", "run", "data")) {
+    Run-Step { pushd data; & $pyCmd apply_catalog_fixes.py; & $pyCmd make_synthetic_evidence.py; if ($RealOnly) { & $pyCmd build_history.py --real-only } else { & $pyCmd build_history.py }; popd } "Build price history (evidence.csv + synthetic demo records)"
+    Run-Step { & $pyCmd data/validate.py } "Validate data"
 }
 
 if ($Task -in @("all", "run")) {

@@ -1,6 +1,7 @@
 #include "json_writer.h"
 #include "shrink_detector.h"
 #include "brand_ranker.h"
+#include "constants.h"
 #include <fstream>
 #include <sstream>
 #include <iomanip>
@@ -49,6 +50,16 @@ namespace JSONWriter {
         return t == "-0" ? "0" : t;
     }
 
+    // Writes one price event as a JSON object (no trailing newline).
+    static void write_event(std::ostream& out, const PriceEvent& e) {
+        out << "{\"type\": \"" << escape_json(e.type) << "\", \"date\": \"" << escape_json(e.date) << "\""
+            << ", \"size_before_g\": " << num(e.size_before_g, 1) << ", \"size_after_g\": " << num(e.size_after_g, 1)
+            << ", \"price_before\": " << num(e.price_before, 2) << ", \"price_after\": " << num(e.price_after, 2)
+            << ", \"unit_before\": " << num(e.unit_before, 2) << ", \"unit_after\": " << num(e.unit_after, 2)
+            << ", \"size_change_pct\": " << num(e.size_change_pct, 1) << ", \"unit_price_change_pct\": " << num(e.unit_price_change_pct, 1)
+            << ", \"severity\": \"" << escape_json(e.severity) << "\", \"confirmed\": " << (e.confirmed ? "true" : "false") << "}";
+    }
+
     bool write_products_to_json(const std::vector<Product>& products, const std::string& output_path) {
 
         std::ofstream out(output_path);
@@ -61,34 +72,58 @@ namespace JSONWriter {
             const auto& p = products[i];
             
             ShrinkEvent shrink = ShrinkDetector::detect_shrink(p.history);
+            const std::vector<PriceEvent> events = ShrinkDetector::detect_events(p.history);
             std::experimental::optional<int> v_score = scorer.score(p, shrink);
             
-            double pack_now = p.history.empty() ? 0.0 : p.history.back().pack_size_g;
-            double price_now = p.history.empty() ? 0.0 : p.history.back().price_inr;
-            double price_100g = p.history.empty() ? 0.0 : p.history.back().price_per_100g;
-            
+            const bool has = !p.history.empty();
             out << "  {\n";
             out << "    \"product_id\": \"" << escape_json(p.product_id) << "\",\n";
-            out << "    \"pack_now_g\": " << pack_now << ",\n";
-            out << "    \"price_now\": " << price_now << ",\n";
-            out << "    \"price_per_100g_now\": " << num(price_100g, 2) << ",\n";
+            // No history means no price and no pack size: null, never 0, so the page can say "no price record yet".
+            out << "    \"pack_now_g\": " << (has ? num(p.history.back().pack_size_g, 1) : std::string("null")) << ",\n";
+            out << "    \"price_now\": " << (has ? num(p.history.back().price_inr, 2) : std::string("null")) << ",\n";
+            out << "    \"price_per_100g_now\": " << (has ? num(p.history.back().price_per_100g, 2) : std::string("null")) << ",\n";
             
-            // history array
+            // history array: one entry per dated record, with the raw price, pack size and source so the page can plot and cite it
             out << "    \"history\": [";
             for (size_t j = 0; j < p.history.size(); ++j) {
-                out << "{\"date\": \"" << escape_json(p.history[j].date) << "\", \"price_per_100g\": " << num(p.history[j].price_per_100g, 2) << "}";
+                const auto& r = p.history[j];
+                out << "{\"date\": \"" << escape_json(r.date) << "\", \"price_per_100g\": " << num(r.price_per_100g, 2)
+                    << ", \"price_inr\": " << num(r.price_inr, 2) << ", \"pack_size\": " << num(r.pack_size_g, 1)
+                    << ", \"source\": \"" << escape_json(r.source) << "\"}";
                 if (j + 1 < p.history.size()) out << ", ";
             }
             out << "],\n";
+
+            // events array: every classified change between consecutive records
+            out << "    \"events\": [";
+            for (size_t j = 0; j < events.size(); ++j) {
+                write_event(out, events[j]);
+                if (j + 1 < events.size()) out << ", ";
+            }
+            out << "],\n";
+
+            // price_summary: first record to latest record
+            if (has) {
+                const auto& f = p.history.front(); const auto& l = p.history.back();
+                int verified = 0; for (const auto& r : p.history) if (Constants::is_verified_source(r.source)) ++verified;
+                out << "    \"price_summary\": {\"records\": " << p.history.size() << ", \"verified_records\": " << verified
+                    << ", \"first_date\": \"" << escape_json(f.date) << "\", \"last_date\": \"" << escape_json(l.date) << "\"";
+                if (p.history.size() > 1 && f.price_per_100g > 0)
+                    out << ", \"unit_price_change_pct\": " << num((l.price_per_100g - f.price_per_100g) / f.price_per_100g * 100.0, 1);
+                else out << ", \"unit_price_change_pct\": null";
+                out << "},\n";
+            } else {
+                out << "    \"price_summary\": null,\n";
+            }
             
-            // shrink object
+            // shrink object: the biggest shrink in the history (kept from contract v1)
             out << "    \"shrink\": {\n";
             if (shrink.detected) {
                 out << "      \"detected\": true,\n";
-                out << "      \"size_before_g\": " << shrink.size_before_g << ",\n";
-                out << "      \"size_after_g\": " << shrink.size_after_g << ",\n";
-                out << "      \"price_before\": " << shrink.price_before << ",\n";
-                out << "      \"price_after\": " << shrink.price_after << ",\n";
+                out << "      \"size_before_g\": " << num(shrink.size_before_g, 1) << ",\n";
+                out << "      \"size_after_g\": " << num(shrink.size_after_g, 1) << ",\n";
+                out << "      \"price_before\": " << num(shrink.price_before, 2) << ",\n";
+                out << "      \"price_after\": " << num(shrink.price_after, 2) << ",\n";
                 out << "      \"size_change_pct\": " << num(shrink.size_change_pct, 1) << ",\n";
                 out << "      \"unit_price_change_pct\": " << num(shrink.unit_price_change_pct, 1) << ",\n";
                 out << "      \"date\": \"" << escape_json(shrink.date) << "\",\n";

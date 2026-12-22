@@ -1,14 +1,16 @@
 PYTHON ?= python3
-.PHONY: all test sample-data run eval serve clean
+HISTORY_FLAGS ?=   # pass --real-only to leave the synthetic demo records out
+.PHONY: all test data run eval serve clean
 all:
 	$(MAKE) -C engine_shrink
 	$(MAKE) -C engine_health
 test:
 	$(MAKE) -C engine_shrink test
 	$(MAKE) -C engine_health test
-sample-data:
-	cd data && $(PYTHON) make_sample_data.py && $(PYTHON) make_history.py && $(PYTHON) validate.py
-run: all
+data:
+	cd data && $(PYTHON) apply_catalog_fixes.py && $(PYTHON) make_synthetic_evidence.py && $(PYTHON) build_history.py $(HISTORY_FLAGS)
+	$(PYTHON) data/validate.py
+run: all data
 	./engine_shrink/shrink data out/shrink_results.json
 	./engine_health/health data out/health_results.json
 	$(PYTHON) scripts/publish_web.py

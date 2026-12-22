@@ -12,7 +12,7 @@ P010,lays,Lay's,chips,8901491101820
 P011,Lays american onion 80gm,Lay's,chips,8901491000772
 P012,Potato waffers,Let'S Try,chips,8906161390580
 P013,Miaow Chips Prawn Crackers,Miaow Miaow,chips,9556345008573
-P014,Chocochips,Nic,chips,8906082372603
+P014,Chocochips,Nic,ice cream,8906082372603
 P015,PRINGLES ( ORIGINAL ),Pringles,chips,8886467122392
 P016,Ragi Chips,Snackible,chips,8906151231862
 P017,Too yumm,Too Yumm,chips,8906090572217
@@ -23,54 +23,47 @@ P021,Handmade Chocolate Orange Honeycomb,Aldi,chocolate,4088600023700
 P022,Dark Chocolate Signature Hoi An,Alluvia Chocolatier,chocolate,8938506900857
 P023,Amul Bitter Chocolate,Amul,chocolate,8901262070836
 P024,Bournville Cranberry,Cadbury,chocolate,0552545625939
-P025,Chocolate Peanut Butter,Disano,chocolate,8904320075446
+P025,Chocolate Peanut Butter,Disano,spreads,8904320075446
 P026,Ferrero Rocher,Ferrero rocher,chocolate,8000500126936
 P027,COCOA POWDER MEDIUM FAT COCOA POWDER,Hershey's,chocolate,8901071211161
 P028,Hersheys Hot Chocolate,Hershey's,chocolate,8901071702744
-P136,Hersheys Cocoa,Hershey's,chocolate,8901071702102
-P029,健達奇趣蛋(女孩版),Kinder,chocolate,80768258
+P029,Kinder Joy (girls edition),Kinder,chocolate,80768258
 P030,Kitkat mini chocolate coated wafer,KitKat,chocolate,8901058005233
 P031,Lindt Excellence 70% Cocoa,Lindt,chocolate,3046920028004
-P032,CHOCOLATE PEANUT BUTTER,MYFITNESS,chocolate,8904327600337
+P032,CHOCOLATE PEANUT BUTTER,MYFITNESS,spreads,8904327600337
 P033,Ragi Chocolate Cookie,Millet Bank,chocolate,8908017693234
-P035,Dark chocolate peanut butter creamy,Pintola,chocolate,8908010900209
+P035,Dark chocolate peanut butter creamy,Pintola,spreads,8908010900209
 P037,Ritter Sport Noir Noisettes Entières,Ritter Sport,chocolate,4000417224002
-P038,Dark Chocolate Peanut Spread - Crunchy,The Whole Truth,chocolate,8906143890152
-P039,Dairy Milk Silk Oreo,Xx:Mondelez International,chocolate,7622201762193
-P080,galaxy milk chocolate smooth milk,mars International india pvt ltd,chocolate,8902433003707
+P038,Dark Chocolate Peanut Spread - Crunchy,The Whole Truth,spreads,8906143890152
+P039,Dairy Milk Silk Oreo,Cadbury,chocolate,7622201762193
 P041,Amul Taaza 1ltr,Amul,dairy,8901262150064
-P062,Amulya dairy whitener,Amulya,dairy,8901262090353
 P042,Standardized Milk,Arokya,dairy,8904057395107
-P043,Original Custard powder,Bird's,dairy,5000354908248
-P044,Butter Chakli,Charliee,dairy,19060477
+P043,Original Custard powder,Bird's,cooking,5000354908248
+P044,Butter Chakli,Charliee,namkeen,19060477
 P045,Dlecta Mozzarella Cheese,D'lecta,dairy,8906010090739
 P046,Creme fraiche,Delhaize,dairy,5400119019149
 P047,Godrej Jersey Doodh Peda,Godrej Jersey,dairy,8906016411606
 P048,Curd,HATSUN,dairy,8904057395602
 P049,Hatsun Curd,Hatsun,dairy,8904057396289
-P050,Classic Hand Roasted Peanuts,Jabsons,dairy,8904067700304
+P050,Classic Hand Roasted Peanuts,Jabsons,namkeen,8904067700304
 P051,Mother dairy classic dahi,Mother Dairy,dairy,8901648022169
 P052,Slim UHT Sterilised Skimmed Milk,Nandini,dairy,8906036672995
 P053,Passendale classic,Passendale,dairy,5410942104158
 P054,Cheese Spread,Philadelphia Original,dairy,7622210624918
 P055,A2 Buffalo Milk,Sid’s Farm,dairy,8905694508257
-P056,Classic Pizza Sauce,The Gourmet Jar,dairy,0763846998411
+P056,Classic Pizza Sauce,The Gourmet Jar,cooking,0763846998411
 P057,Toned Milk,Thirumala,dairy,8906023644028
 P058,Verka Shakti Milk,Verka,dairy,8901826601209
-P079,Nestle Milkmaid Mini,Xx:Nestle,dairy,8901058021950
 P061,Real Almond Milk,137 Degrees,drinks,8854761951413
+P062,Amulya dairy whitener,Amulya,dairy,8901262090353
 P063,Packaged Drinking Water,Aquafina,drinks,8902080504060
 P064,Lemon Flavoured 2ltr,Campa,drinks,8904132952621
-P135,Cocacola zero,Coca-Cola,drinks,3948764012914
+P066,maaza,Maaza,drinks,3948764092800
 P067,Protein Milkshake,Epigamia Turbo,drinks,8906059636615
 P068,Heritage Milk Shake,Heritage,drinks,8904089974844
-P132,Jeera Masala Soda,Kaycee,drinks,8908000682788
-P133,Kaycee English Lime & Lemon,Kaycee English,drinks,8908000682085
-P071,Limca,Limca,drinks,8901764052910
-P066,maaza,Maaza,drinks,3948764092800
-P134,Popping Bobba Lychee,Moi Soi,drinks,8906135191601
 P069,Swing Coconut Water,Paper Boat,drinks,8906080604690
 P070,frroti,Parle Agro,drinks,8902579103170
+P071,Limca,Limca,drinks,8901764052910
 P072,Mixed Fruit,Raw Pressery,drinks,8904258700748
 P073,activ 100% Coconut water,Real,drinks,8901207037795
 P074,Red bull sugar free,Red Bull,drinks,90162800
@@ -78,6 +71,8 @@ P075,Tender Coconut Water,Richyum,drinks,8938555026263
 P076,Mogu lychee,Sappe Public Company Limited,drinks,8850389100684
 P077,Sprite,Sprite,drinks,8901764032806
 P078,Thumbs Up 750ml pet,Thums Up,drinks,3948764042270
+P079,Nestle Milkmaid Mini,Nestle,dairy,8901058021950
+P080,galaxy milk chocolate smooth milk,Galaxy,chocolate,8902433003707
 P081,Death by chocolate Guilt free icecream cone,Go Zero,ice cream,4908419757941
 P082,Belgian Dark Chocolate Guilt Free Ice Cream Tub,Go Zero,ice cream,8908019757064
 P083,Chocolate Ice Cream,Kwality Walls,ice cream,8909106048928
@@ -87,31 +82,31 @@ P086,Masala sev murmura,Balaji,namkeen,8906010501259
 P087,Balaji Farali Chivda,Balaji,namkeen,8906010500078
 P088,Tana-bana,Bikaji,namkeen,8906005504395
 P089,Soya Sticks,Bikaji,namkeen,8905950003892
-P090,Jeera Cookies,Global Choice,namkeen,0692058029630
+P090,Jeera Cookies,Global Choice,biscuits,0692058029630
 P091,Haldirams Khatta Meetha,Haldiram's,namkeen,8904004401189
 P092,Haldirams Alu Bhujia,Haldiram's,namkeen,8904004400762
 P093,Aloo Bhujia,Haldiram's,namkeen,8904063240187
 P094,BHUJIA,Haldiram's,namkeen,8904063200051
-P095,Natural Peanut Butter Crunch,ALPINO,other,8906127550010
-P096,Roasted Short Vermicelli,Anil,other,8906042150029
-P097,Oreo Original (Vanilla),BABYMONSTER OREO,other,8992760221028
-P098,Balaji Wafers Sev Murmura,Balaji,other,8906010500214
-P099,The Original Bourbon Creme Biscuit with Chocolate,Britannia,other,8901063136441
-P100,Bolacha Manteiga Belgas,Chabrior,other,5604260227174
-P101,Instant Gulab Jamun mix,Chitale Foods,other,8906002730018
-P102,Cantucci Toscani - Fine food,Fine Food,other,7610827760259
-P103,Crunchy Granola,Fit & Flex,other,8908013252015
-P104,Peanut Butter Creamy,GOODY,other,6281014110013
-P105,MARCO CRUNCHY PEANUT BUTTER,Marco,other,8908004415177
-P106,Bourbo,Mrs. Bector's Cremica,other,8906078262178
-P107,SHIN RAMYUN kpoptészta,NONGSHIM,other,8801043150620
-P108,Dry Cake,Pran,other,0831730007065
-P109,Buldak HOT Chicken Flavor Ramen,Samyang,other,8801073115378
-P110,NONGSP 席 GOURMET SPICY SPICY & CREAMY FLAVOUR Toom,Shin Ramyun,other,8801043018470
-P111,Marie go round,Sunder,other,8906152260885
-P112,Super Millets Ragi And Jowar Cookies,Sunfeast,other,8901725010805
-P113,Pecan & almond grain-free granola,The Paleo Foods Co,other,2000000148087
-P114,X-press Instant Noodles Vegetable Flavour 70g,WAI WAI,other,8906013030947
+P095,Natural Peanut Butter Crunch,ALPINO,spreads,8906127550010
+P096,Roasted Short Vermicelli,Anil,cooking,8906042150029
+P097,Oreo Original (Vanilla),Oreo,biscuits,8992760221028
+P098,Balaji Wafers Sev Murmura,Balaji,namkeen,8906010500214
+P099,The Original Bourbon Creme Biscuit with Chocolate,Britannia,biscuits,8901063136441
+P100,Bolacha Manteiga Belgas,Chabrior,biscuits,5604260227174
+P101,Instant Gulab Jamun mix,Chitale Foods,cooking,8906002730018
+P102,Cantucci Toscani - Fine food,Fine Food,biscuits,7610827760259
+P103,Crunchy Granola,Fit & Flex,cereal,8908013252015
+P104,Peanut Butter Creamy,GOODY,spreads,6281014110013
+P105,MARCO CRUNCHY PEANUT BUTTER,Marco,spreads,8908004415177
+P106,Bourbo,Mrs. Bector's Cremica,biscuits,8906078262178
+P107,Shin Ramyun,NONGSHIM,noodles,8801043150620
+P108,Dry Cake,Pran,biscuits,0831730007065
+P109,Buldak HOT Chicken Flavor Ramen,Samyang,noodles,8801073115378
+P110,Shin Ramyun Gourmet Spicy and Creamy,Nongshim,noodles,8801043018470
+P111,Marie go round,Sunder,biscuits,8906152260885
+P112,Super Millets Ragi And Jowar Cookies,Sunfeast,biscuits,8901725010805
+P113,Pecan & almond grain-free granola,The Paleo Foods Co,cereal,2000000148087
+P114,X-press Instant Noodles Vegetable Flavour 70g,WAI WAI,noodles,8906013030947
 P115,ProteinX Bar,Bolt Nutrition,protein bars,0850041152776
 P116,Strawberry Creme,Superyou,protein bars,8908024977037
 P117,Peanut Butter Protein Bar,The Whole Truth,protein bars,8908013479122
@@ -120,7 +115,7 @@ P119,Yoga Bar Protein Bar,Yoga Bar,protein bars,8904335602385
 P120,Daily 10g Protein Bar,Yoga Bar,protein bars,8904335602392
 P121,SYNTHA-6 Ultra Premium Protein Matrix Chocolate Milkshake,Bio Engineered Supplements & Nutrition,protein powder,0834266007202
 P122,Plant Protein - Mango,Happy Cultures,protein powder,8908017087439
-P123,Dark Chocolate Peanut Butter with added Whey,Myfitness,protein powder,8904327601969
+P123,Dark Chocolate Peanut Butter with added Whey,Myfitness,spreads,8904327601969
 P124,Optimum nutrition whey protein,Optimum Nutrition,protein powder,0748927065725
 P125,Prohance - HP Vanilla Flavour,Prohance,protein powder,8901127034270
 P126,Whey Protein Isolate (Chocolate),The Func Lab,protein powder,8906199680257
@@ -129,3 +124,22 @@ P128,Chocolate Protein Powder,The Func Lab,protein powder,8906199680554
 P129,Whey Protein Concentrate Unflavoured,The Whole Truth,protein powder,8906143891661
 P130,Pista Badaam Whey Protein,The Whole Truth,protein powder,8906143891784
 P131,Prostar 100% Whey Protein,Ultimate Nutrition,protein powder,0099071001498
+P132,Jeera Masala Soda,Kaycee,drinks,8908000682788
+P133,Kaycee English Lime & Lemon,Kaycee English,drinks,8908000682085
+P134,Popping Bobba Lychee,Moi Soi,drinks,8906135191601
+P135,Cocacola zero,Coca-Cola,drinks,3948764012914
+P136,Hersheys Cocoa,Hershey's,chocolate,8901071702102
+P137,Nandini Toned Milk (blue pouch),Nandini,dairy,
+P138,Mother Dairy Toned Milk (pouch),Mother Dairy,dairy,
+P139,Verka Full Cream Milk (500 ml pouch),Verka,dairy,
+P140,Maggi 2-Minute Noodles ₹7 pack,Maggi,noodles,
+P141,Maggi 2-Minute Noodles ₹10 pack,Maggi,noodles,
+P142,Maggi 2-Minute Noodles ₹15 pack,Maggi,noodles,
+P143,Maggi 2-Minute Noodles ₹30 pack,Maggi,noodles,
+P144,Maggi 2-Minute Noodles ₹60 pack,Maggi,noodles,
+P145,Parle-G Biscuits ₹5 pack,Parle,biscuits,
+P146,Parle-G Biscuits ₹10 pack,Parle,biscuits,
+P147,Aloo Bhujia ₹10 pack,Haldiram's,namkeen,
+P148,Lay's Classic Salted ₹10 pack,Lay's,chips,
+P149,Pepsi ₹40 PET bottle,Pepsi,drinks,
+P150,Amul Butter 100 g,Amul,dairy,

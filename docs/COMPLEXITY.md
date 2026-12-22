@@ -7,7 +7,7 @@ n = history records per product, P = products, B = brands in a category, k = bra
 |---|---|---|---|
 | Hash map (`unordered_map`) | `csv_loader`: product store by id | O(1) average, O(P) worst | O(P) |
 | Date-sorted vector | `Product::history`, sorted in `normalizer` | sort O(n log n); append O(1) | O(n) |
-| Sliding window (`deque`, size 2) | `shrink_detector` | O(n) per product | O(1) extra |
+| Sliding window (`deque`, size 2) | `shrink_detector::detect_events` classifies each consecutive pair; `detect_shrink` picks the biggest shrink | O(n) per product | O(1) extra window + O(e) events |
 | Segment tree | `segment_tree`: range min, max, average of price per 100 g | build O(n); query and update O(log n) | O(n) |
 | Min-heap (`priority_queue`) | `brand_ranker`: top-k brands per category | O(B log k) per category | O(k) |
 

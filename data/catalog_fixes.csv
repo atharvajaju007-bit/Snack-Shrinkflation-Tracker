@@ -1,0 +1,43 @@
+product_id,field,new_value,reason
+P014,category,ice cream,"NIC Chocochips is an ice cream tub, not chips"
+P029,name,Kinder Joy (girls edition),Name was in Chinese characters
+P097,brand,Oreo,Brand field held a fan-merchandise name
+P039,brand,Cadbury,Brand field held an Open Food Facts import prefix
+P079,brand,Nestle,Brand field held an Open Food Facts import prefix
+P080,brand,Galaxy,Brand field held the manufacturer's legal name
+P107,name,Shin Ramyun,Name had stray non-English text
+P110,brand,Nongshim,Brand field repeated the product name
+P110,name,Shin Ramyun Gourmet Spicy and Creamy,Name had stray non-English text
+P041,unit,ml,Milk is sold by volume
+P101,pack_size_g,198,Pack size had 9 decimal places from a unit conversion
+P131,pack_size_g,2268,Pack size had 5 decimal places from a unit conversion (5 lb)
+P025,category,spreads,Grouped by product type: spreads and nut butters
+P032,category,spreads,Grouped by product type: spreads and nut butters
+P035,category,spreads,Grouped by product type: spreads and nut butters
+P038,category,spreads,Grouped by product type: spreads and nut butters
+P095,category,spreads,Grouped by product type: spreads and nut butters
+P104,category,spreads,Grouped by product type: spreads and nut butters
+P105,category,spreads,Grouped by product type: spreads and nut butters
+P123,category,spreads,Grouped by product type: spreads and nut butters
+P090,category,biscuits,Grouped by product type: biscuits and cookies
+P097,category,biscuits,Grouped by product type: biscuits and cookies
+P099,category,biscuits,Grouped by product type: biscuits and cookies
+P100,category,biscuits,Grouped by product type: biscuits and cookies
+P102,category,biscuits,Grouped by product type: biscuits and cookies
+P106,category,biscuits,Grouped by product type: biscuits and cookies
+P108,category,biscuits,Grouped by product type: biscuits and cookies
+P111,category,biscuits,Grouped by product type: biscuits and cookies
+P112,category,biscuits,Grouped by product type: biscuits and cookies
+P107,category,noodles,Grouped by product type: instant noodles
+P109,category,noodles,Grouped by product type: instant noodles
+P110,category,noodles,Grouped by product type: instant noodles
+P114,category,noodles,Grouped by product type: instant noodles
+P103,category,cereal,Grouped by product type: cereal and granola
+P113,category,cereal,Grouped by product type: cereal and granola
+P044,category,namkeen,Grouped by product type: savoury snack
+P050,category,namkeen,Grouped by product type: savoury snack
+P098,category,namkeen,Grouped by product type: savoury snack
+P043,category,cooking,Grouped by product type: cooking ingredients and mixes
+P056,category,cooking,Grouped by product type: cooking ingredients and mixes
+P096,category,cooking,Grouped by product type: cooking ingredients and mixes
+P101,category,cooking,Grouped by product type: cooking ingredients and mixes

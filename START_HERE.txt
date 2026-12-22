@@ -1,4 +1,4 @@
 1. cd into this folder (needs g++, make, python3)
-2. make sample-data && make run
-3. make serve   -> open http://localhost:8000 and press Ctrl+Shift+R
-Real data: see README.md
+2. make run          (Windows: .\run_all.ps1 -Task all)
+3. make serve        -> open http://localhost:8000 and press Ctrl+Shift+R
+Price data lives in data/evidence.csv (see docs/how_to_add_real_prices.md). Details: README.md

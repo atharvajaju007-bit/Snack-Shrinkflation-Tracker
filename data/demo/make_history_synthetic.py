@@ -1,4 +1,5 @@
-"""Builds 12 monthly price/size records per product around anchors. Fixed seed.
+"""DEMO ONLY. The page and engines no longer use this. Output goes to data/demo/, never to data/price_history.csv.
+Builds 12 monthly price/size records per product around anchors. Fixed seed.
 ~35% of products get a shrink event (size drops 5-20%, price stays flat) -> events_truth.csv."""
 import csv, random, statistics, sys, hashlib, datetime
 random.seed(7)
@@ -55,8 +56,8 @@ for pid, a in anchors.items():
     if shrink:
         truth.append([pid, month_start(a["date"], k - 1), "shrink", round((size - old_size) / old_size * 100, 1)])
 hist.sort(key=lambda r: (r[0], r[1]))
-for f, h, rows in [("price_history.csv", "product_id,date,price_inr,pack_size_g,source", hist),
-                   ("events_truth.csv", "product_id,date,type,size_change_pct", truth)]:
+for f, h, rows in [("demo/price_history_demo.csv", "product_id,date,price_inr,pack_size_g,source", hist),
+                   ("demo/events_truth_demo.csv", "product_id,date,type,size_change_pct", truth)]:
     with open(f, "w", newline="") as fh: cw = csv.writer(fh, lineterminator="\n"); cw.writerow(h.split(",")); cw.writerows(rows)
 print(len(hist), "history rows,", len(truth), "shrink events")
 if DEMO_MODE:

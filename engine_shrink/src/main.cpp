@@ -3,6 +3,7 @@
 #include <algorithm>
 #include <fstream>
 #include <iostream>
+#include <map>
 #include "brand_ranker.h"
 #include "csv_loader.h"
 #include "json_writer.h"
@@ -38,12 +39,15 @@ int main(int argc, char* argv[]) {
         return 1;
     }
 
-    int detected = 0, insufficient = 0;
+    int insufficient = 0;
+    std::map<std::string, int> by_type;
     for (const auto& p : products) {
         if (!p.data_sufficient) { ++insufficient; continue; }
-        if (ShrinkDetector::detect_shrink(p.history).detected) ++detected;
+        for (const auto& ev : ShrinkDetector::detect_events(p.history)) ++by_type[ev.type];
     }
-    std::cerr << products.size() << " products, " << detected << " shrink events, " << insufficient
-              << " with insufficient history -> " << argv[2] << "\n";
+    int priced = static_cast<int>(products.size()) - insufficient;
+    std::cerr << products.size() << " products, " << priced << " with 2+ dated price records, " << insufficient << " without enough history";
+    for (const auto& kv : by_type) std::cerr << " | " << kv.first << ": " << kv.second;
+    std::cerr << " -> " << argv[2] << "\n";
     return 0;
 }

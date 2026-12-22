@@ -23,6 +23,20 @@ struct ShrinkEvent {
     bool confirmed = false;
 };
 
+// One change between two consecutive dated records of the same product.
+struct PriceEvent {
+    std::string type;                 // see Constants::EV_*
+    std::string date;                 // date of the newer record
+    double size_before_g = 0.0, size_after_g = 0.0;
+    double price_before = 0.0, price_after = 0.0;
+    double unit_before = 0.0, unit_after = 0.0;   // price per 100 g
+    double size_change_pct = 0.0;
+    double unit_price_change_pct = 0.0;
+    std::string severity;
+    bool confirmed = false;           // both records come from a verified source (real or reported)
+    bool is_shrink() const { return type == "shrinkflation" || type == "stealth_shrink"; }
+};
+
 struct Product {
     std::string product_id;
     std::string name;

@@ -1,0 +1,15 @@
+product_id,name,brand,category,barcode,unit,pack_size,reason
+P137,Nandini Toned Milk (blue pouch),Nandini,dairy,,ml,1000,Documented price/pack history in evidence.csv; not an Open Food Facts item
+P138,Mother Dairy Toned Milk (pouch),Mother Dairy,dairy,,ml,1000,Documented price/pack history in evidence.csv; not an Open Food Facts item
+P139,Verka Full Cream Milk (500 ml pouch),Verka,dairy,,ml,500,Documented price/pack history in evidence.csv; not an Open Food Facts item
+P140,Maggi 2-Minute Noodles ₹7 pack,Maggi,noodles,,g,35,Documented price/pack history in evidence.csv; not an Open Food Facts item
+P141,Maggi 2-Minute Noodles ₹10 pack,Maggi,noodles,,g,52,Documented price/pack history in evidence.csv; not an Open Food Facts item
+P142,Maggi 2-Minute Noodles ₹15 pack,Maggi,noodles,,g,75,Documented price/pack history in evidence.csv; not an Open Food Facts item
+P143,Maggi 2-Minute Noodles ₹30 pack,Maggi,noodles,,g,150,Documented price/pack history in evidence.csv; not an Open Food Facts item
+P144,Maggi 2-Minute Noodles ₹60 pack,Maggi,noodles,,g,300,Documented price/pack history in evidence.csv; not an Open Food Facts item
+P145,Parle-G Biscuits ₹5 pack,Parle,biscuits,,g,100,Documented price/pack history in evidence.csv; not an Open Food Facts item
+P146,Parle-G Biscuits ₹10 pack,Parle,biscuits,,g,140,Documented price/pack history in evidence.csv; not an Open Food Facts item
+P147,Aloo Bhujia ₹10 pack,Haldiram's,namkeen,,g,55,Documented price/pack history in evidence.csv; not an Open Food Facts item
+P148,Lay's Classic Salted ₹10 pack,Lay's,chips,,g,40,Documented price/pack history in evidence.csv; not an Open Food Facts item
+P149,Pepsi ₹40 PET bottle,Pepsi,drinks,,ml,600,Documented price/pack history in evidence.csv; not an Open Food Facts item
+P150,Amul Butter 100 g,Amul,dairy,,g,100,Documented price/pack history in evidence.csv; not an Open Food Facts item
